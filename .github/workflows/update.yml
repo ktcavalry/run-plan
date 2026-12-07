@@ -1,0 +1,41 @@
+name: rebuild-calendar
+
+on:
+  push:
+    paths:
+      - 'plan.json'
+      - 'data/results.csv'
+      - 'make_plan.py'
+      - 'build.py'
+      - '.github/workflows/update.yml'
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build calendar
+        run: |
+          python make_plan.py
+          python build.py --bump
+          python validate_ics.py
+
+      - name: Commit rebuilt artifacts
+        run: |
+          git config user.name  "run-plan-bot"
+          git config user.email "run-plan-bot@users.noreply.github.com"
+          if [ -n "$(git status --porcelain docs plan.json)" ]; then
+            git add docs plan.json
+            git commit -m "chore: rebuild calendar [skip ci]"
+            git push
+          else
+            echo "no changes"
+          fi
