@@ -471,7 +471,7 @@ def write_html(plan, zones, seq, results, updated, zones_source):
     html += '<a class="btn ghost" href="%s" target="_blank">加入 Google 日历</a>' % gcal
     html += ('<div class="sub" style="margin-top:14px">服务器返回 <code>text/calendar</code>，'
              '这是小米日历能识别订阅的关键。若小米的「URL 导入」只做一次性导入，'
-             '改用 <b>DAVx⁵</b> 挂同一链接，就能定时同步。</div>')
+             '就装第③节的 <b>ICSx⁵</b> 挂同一链接，它会定时同步。</div>')
     html += '</div>'
 
     html += '<h2>② 小米日历怎么加</h2>'
@@ -481,8 +481,28 @@ def write_html(plan, zones, seq, results, updated, zones_source):
     html += '<li>进入 <kbd>设置</kbd> → <kbd>日程导入</kbd>／<kbd>账号与同步</kbd> → <kbd>URL 导入</kbd></li>'
     html += '<li>粘贴链接 → 确认。之后课表会以独立日历出现</li>'
     html += '<li>检查该日历设置里是否有 <b>同步频率 / 上次同步时间</b>。'
-    html += '有 = 真订阅（会跟着更新）；没有 = 一次性导入，需用 DAVx⁵ 或手动重导</li>'
+    html += '有 = 真订阅（会跟着更新）；没有 = 一次性导入，需用 ICSx⁵ 或手动重导</li>'
     html += '</ol></div>'
+
+    html += '<h2>②b 订阅 App：ICSx⁵（不是 DAVx⁵）</h2>'
+    html += '<div class="card">'
+    html += ('<p style="margin-top:0"><b>DAVx⁵ 装错了</b>——它是 CalDAV/CardDAV 双向同步客户端，'
+             '用来连 Nextcloud/邮箱那种服务器；我们只有一个只读的 .ics 链接，'
+             '对应的是同门兄弟 <b>ICSx⁵</b>（同一个作者 bitfire）。</p>')
+    html += '<ol class="steps">'
+    html += '<li>装：华为应用市场搜 <kbd>ICSx⁵</kbd>（无需 Google 账号）；'
+    html += '或 Google Play / F-Droid（包名 <code>at.bitfire.icsdroid</code>）</li>'
+    html += '<li>打开 ICSx⁵ → 右下角 <kbd>+</kbd> → 选 <kbd>URL</kbd></li>'
+    html += ('<li>粘贴 <code>%s</code>（要 https，不要 webcal）→ 下一步。'
+             '不用填用户名密码</li>' % ICS_URL)
+    html += '<li>起个名字（如「冬训课表」）、选个颜色 → 完成</li>'
+    html += ('<li><b>小米必做</b>：设置 → 应用管理 → ICSx⁵ → 省电策略选「无限制」、'
+             '允许「自启动」。小米会掐后台同步，官方 FAQ 专门列了这条</li>')
+    html += '<li>同步间隔设在 ICSx⁵ 主界面（全局设置，最小 1 小时即可）</li>'
+    html += '</ol>'
+    html += ('<div class="sub" style="margin-top:12px">课表会以只读日历出现在小米日历里，'
+             '和我这边的链接保持同步；想手动更新就在 ICSx⁵ 列表下拉一下。</div>')
+    html += '</div>'
 
     html += '<h2>③ 配速区间（当前）</h2>'
     html += '<div class="card"><div class="zone">'
