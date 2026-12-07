@@ -69,6 +69,8 @@ def main():
     uids = [e['UID'][0] for e in events]
     check(len(uids) == len(set(uids)), 'UID 全局唯一（%d 个）' % len(uids))
     check(all('SEQUENCE' in e for e in events), '每个事件都有 SEQUENCE')
+    check(all('LAST-MODIFIED' in e for e in events),
+          '每个事件都有 LAST-MODIFIED（订阅端据此判断事件是否变化）')
     check(all(any(k.startswith('DTSTART') for k in e) for e in events),
           '每个事件都有 DTSTART')
     check(all(any(k.startswith('DTEND') for k in e) for e in events),

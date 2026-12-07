@@ -270,6 +270,9 @@ def make_vevents(plan, seq, zones):
             # DTSTAMP 由 seq 决定，而不是「当前时间」——这样同一 seq 重跑 build
             # 产出完全相同的字节，CI 不会因为时间戳变化而反复产生空提交。
             ev.append('DTSTAMP:%sZ' % dtstamp(seq))
+            # LAST-MODIFIED 与 DTSTAMP 同源：ICSx⁵ 等订阅端靠它判断某 UID 是否
+            # 变过，只更新变化的事件。同源可保证字节稳定（幂等）。
+            ev.append('LAST-MODIFIED:%sZ' % dtstamp(seq))
             if allday:
                 nxt = d + datetime.timedelta(days=1)
                 ev.append('DTSTART;VALUE=DATE:' + d.strftime('%Y%m%d'))
