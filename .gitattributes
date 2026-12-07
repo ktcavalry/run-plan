@@ -1,0 +1,6 @@
+# ICS 必须是 CRLF，禁止任何行尾转换
+*.ics -text
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
