@@ -25,11 +25,6 @@ UID_DOMAIN = 'ktcavalry.github.io'
 PAGES_URL = 'https://ktcavalry.github.io/run-plan'
 ICS_URL = PAGES_URL + '/plan.ics'
 
-KIND_ICON = {
-    'quality': '🔥', 'easy': '🏃', 'long': '🛣️', 'strength': '💪',
-    'test': '📏', 'race': '🏁', 'rest': '😴',
-}
-
 # ---------------------------------------------------------------- Daniels 公式
 def vo2_of(v_m_per_min):
     """跑步速度 m/min -> 摄氧量 ml/kg/min（Daniels & Gilbert）"""
@@ -237,10 +232,7 @@ def make_vevents(plan, seq, zones):
         wn = w['w']
         for i, x in enumerate(w['sessions']):
             kind = x['kind']
-            icon = KIND_ICON.get(kind, '🏃')
             title = x['title']
-            if not title.startswith(icon):
-                title = icon + ' ' + title
             title = '【W%d】%s' % (wn, title)
 
             dur = int(x.get('durMin') or 0)
@@ -423,7 +415,7 @@ def write_html(plan, zones, seq, results, updated, zones_source):
             klass = ' class="race"'
         elif cur_w == w['w']:
             klass = ' class="now"'
-        qtxt = q[0]['title'].replace('🔥 ', '').replace('📏 ', '') if q else '—'
+        qtxt = q[0]['title'] if q else '—'
         ltxt = '%s km' % lng[0]['km'] if lng else ('比赛 21.1 km' if race else '—')
         rows.append('<tr%s><td>W%d</td><td>%s ~ %s</td><td>%s</td>'
                     '<td class="q">%s</td><td class="l">%s</td><td class="pace">%s km</td></tr>'
