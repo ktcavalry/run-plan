@@ -568,7 +568,14 @@ def main():
     old = ''
     if os.path.exists(ch_path):
         old = open(ch_path, encoding='utf-8').read()
-    sig = '%s|%s|%s' % (seq, zones['vdot'], zones['T'])
+    # 签名只看「内容」不看「序号」：纯粹重发一次（seq+1 但课表没动）不该在
+    # 变更记录里留痕，否则每次修 bug 都会多一条对人类无意义的条目。
+    import hashlib as _h
+    _payload = _h.sha256(
+        (json.dumps(plan['weeks'], ensure_ascii=False, sort_keys=True)
+         + json.dumps(zones, ensure_ascii=False, sort_keys=True)).encode('utf-8')
+    ).hexdigest()[:12]
+    sig = _payload
     marker = '<!-- sig:%s -->' % sig
     if marker in old:
         print('CHANGE: 无实质变化，不追加')
