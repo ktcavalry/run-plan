@@ -1,0 +1,330 @@
+{
+ "fetchedAt": "2026-12-07 15:43",
+ "races": [
+  {
+   "id": "zc-83246",
+   "name": "2026海口马拉松",
+   "date": "2026-12-27",
+   "city": "海南 海口市 琼山区 日月广场",
+   "region": "国内",
+   "tags": [
+    "C类"
+   ],
+   "regStatus": "报名中（截止 12-15 18:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-15 18:00",
+   "url": "https://zuicool.com/event/83246",
+   "pinned": false
+  },
+  {
+   "id": "pinned-jiading-half-2027",
+   "name": "2027 上海嘉定半程马拉松暨蒸蒸日上迎新跑",
+   "date": "2027-01-01",
+   "city": "上海 嘉定区（上赛场）",
+   "region": "江浙沪",
+   "tags": [
+    "半马",
+    "迎新跑"
+   ],
+   "regStatus": "报名已截止",
+   "regOpen": null,
+   "regEnd": "2026-12-06 23:59",
+   "url": "https://www.zuicool.com/events",
+   "pinned": true
+  },
+  {
+   "id": "zc-21905",
+   "name": "2027中缅瑞丽—木姐跨国半程马拉松",
+   "date": "2027-01-02",
+   "city": "云南 德宏傣族景颇族自治州 瑞丽市 姐告金龙御隆湾国际酒店",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 12-20 23:59）",
+   "regOpen": null,
+   "regEnd": "2026-12-20 23:59",
+   "url": "https://zuicool.com/event/21905",
+   "pinned": false
+  },
+  {
+   "id": "zc-37017",
+   "name": "2027泉州石狮半程马拉松",
+   "date": "2027-01-02",
+   "city": "福建 泉州市 石狮市 泰禾广场附近",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 12-10 18:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-10 18:00",
+   "url": "https://zuicool.com/event/37017",
+   "pinned": false
+  },
+  {
+   "id": "pinned-chongqing-2027",
+   "name": "2027 重庆马拉松",
+   "date": "2027-01-10",
+   "city": "重庆 南岸区",
+   "region": "国内",
+   "tags": [
+    "金标",
+    "全马"
+   ],
+   "regStatus": "报名已截止",
+   "regOpen": null,
+   "regEnd": null,
+   "url": "https://www.cqmarathon.com/",
+   "pinned": true
+  },
+  {
+   "id": "zc-76811",
+   "name": "2027人民保险茂名马拉松赛",
+   "date": "2027-01-10",
+   "city": "广东 茂名市 中国第一滩景区",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 12-15 18:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-15 18:00",
+   "url": "https://zuicool.com/event/76811",
+   "pinned": false
+  },
+  {
+   "id": "zc-86038",
+   "name": "2027建发厦门马拉松赛",
+   "date": "2027-01-10",
+   "city": "福建 厦门市 厦门国际会展中心",
+   "region": "国内",
+   "tags": [
+    "白金标",
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名已截止",
+   "regOpen": null,
+   "regEnd": "2026-10-14 18:00",
+   "url": "https://zuicool.com/event/86038",
+   "pinned": false
+  },
+  {
+   "id": "zc-58261",
+   "name": "2027攀枝花·盐边半程马拉松",
+   "date": "2027-01-17",
+   "city": "四川 攀枝花市 盐边县 盐边县南入口",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "即将报名（12-08 10:00）",
+   "regOpen": "2026-12-08 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/58261",
+   "pinned": false
+  },
+  {
+   "id": "zc-63554",
+   "name": "2027紫金农商银行南京仙林半程马拉松",
+   "date": "2027-02-28",
+   "city": "江苏 南京市 栖霞区 仙林羊山公园西门",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类",
+    "精英标"
+   ],
+   "regStatus": "报名中（截止 12-18 18:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-18 18:00",
+   "url": "https://zuicool.com/event/63554",
+   "pinned": false
+  },
+  {
+   "id": "zc-28600",
+   "name": "2027眉山仁寿半程马拉松暨跑遍四川（眉山站）",
+   "date": "2027-02-28",
+   "city": "四川 眉山市 仁寿县 仁寿体育场",
+   "region": "国内",
+   "tags": [
+    "白金标",
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 12-20 22:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-20 22:00",
+   "url": "https://zuicool.com/event/28600",
+   "pinned": false
+  },
+  {
+   "id": "zc-66254",
+   "name": "2027桐乡半程马拉松",
+   "date": "2027-03-14",
+   "city": "浙江 嘉兴市 桐乡市 桐乡市全民健身中心暨李宁体育园",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 12-18 18:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-18 18:00",
+   "url": "https://zuicool.com/event/66254",
+   "pinned": false
+  },
+  {
+   "id": "zc-21203",
+   "name": "2027海澜之家无锡马拉松",
+   "date": "2027-03-14",
+   "city": "江苏 无锡市 滨湖区 太湖大道隐秀路路口",
+   "region": "江浙沪",
+   "tags": [
+    "金标",
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "即将报名（12-08 10:00）",
+   "regOpen": "2026-12-08 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/21203",
+   "pinned": false
+  },
+  {
+   "id": "pinned-sh-half-2027",
+   "name": "2027 上海半程马拉松（目标主赛）",
+   "date": "2027-03-21",
+   "city": "上海 浦东新区",
+   "region": "江浙沪",
+   "tags": [
+    "世界田联金标",
+    "目标赛事"
+   ],
+   "regStatus": "待官宣（预计1月报名）",
+   "regOpen": null,
+   "regEnd": null,
+   "url": "https://www.shang-ma.com/",
+   "pinned": true
+  },
+  {
+   "id": "pinned-wuhan-2027",
+   "name": "2027 武汉马拉松",
+   "date": "2027-03-21",
+   "city": "湖北 武汉市",
+   "region": "国内",
+   "tags": [
+    "世界田联金标",
+    "预计档期"
+   ],
+   "regStatus": "预热直通中 / 待正式报名",
+   "regOpen": null,
+   "regEnd": null,
+   "url": "https://www.wuhanmarathon.org/",
+   "pinned": true
+  },
+  {
+   "id": "pinned-yangzhou-half-2027",
+   "name": "2027 扬州鉴真半程马拉松",
+   "date": "2027-03-28",
+   "city": "江苏 扬州市",
+   "region": "江浙沪",
+   "tags": [
+    "世界田联路跑锦标赛",
+    "金标半马"
+   ],
+   "regStatus": "关注官方放号",
+   "regOpen": null,
+   "regEnd": null,
+   "url": "https://www.yzmls.com/",
+   "pinned": true
+  },
+  {
+   "id": "zc-95996",
+   "name": "2027伦敦马拉松",
+   "date": "2027-04-25",
+   "city": "英国 伦敦 Greenwich Park 格林威治",
+   "region": "海外大满贯",
+   "tags": [
+    "大满贯",
+    "白金标"
+   ],
+   "regStatus": "报名中（截止 12-31 23:59）",
+   "regOpen": null,
+   "regEnd": "2026-12-31 23:59",
+   "url": "https://zuicool.com/event/95996",
+   "pinned": false
+  },
+  {
+   "id": "zc-43037",
+   "name": "2027长城国际马拉松（天津黄崖关）",
+   "date": "2027-05-15",
+   "city": "天津 蓟州区 黄崖关长城阴阳广场",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 03-31 23:59）",
+   "regOpen": null,
+   "regEnd": "2027-03-31 23:59",
+   "url": "https://zuicool.com/event/43037",
+   "pinned": false
+  },
+  {
+   "id": "zc-57468",
+   "name": "2027柏林马拉松",
+   "date": "2027-09-26",
+   "city": "德国 柏林 勃兰登堡门",
+   "region": "海外大满贯",
+   "tags": [
+    "大满贯",
+    "白金标"
+   ],
+   "regStatus": "报名中（截止 03-31 23:59）",
+   "regOpen": null,
+   "regEnd": "2027-03-31 23:59",
+   "url": "https://zuicool.com/event/57468",
+   "pinned": false
+  },
+  {
+   "id": "zc-13732",
+   "name": "2027芝加哥马拉松",
+   "date": "2027-10-10",
+   "city": "美国 芝加哥 格兰特公园（Columbus Drive 起跑区）",
+   "region": "海外大满贯",
+   "tags": [
+    "大满贯",
+    "白金标"
+   ],
+   "regStatus": "报名中（截止 02-28 23:59）",
+   "regOpen": null,
+   "regEnd": "2027-02-28 23:59",
+   "url": "https://zuicool.com/event/13732",
+   "pinned": false
+  },
+  {
+   "id": "pinned-sh-full-2027",
+   "name": "2027 上海马拉松",
+   "date": "2027-12-05",
+   "city": "上海 外滩",
+   "region": "江浙沪",
+   "tags": [
+    "大满贯候选",
+    "白金标"
+   ],
+   "regStatus": "已官宣定档（预计4月底报名）",
+   "regOpen": null,
+   "regEnd": null,
+   "url": "https://www.shang-ma.com/",
+   "pinned": true
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-07",
+   "title": "暖冬之约，川内首跑！2027攀枝花·盐边半程马拉松，12月8日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/323725"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "2027上海马拉松 官宣定档",
+   "url": "https://www.zuicool.com/news/archives/323730"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "喜迎新年！2027天津西青郊野迎新长跑赛 报名开启",
+   "url": "https://www.zuicool.com/news/archives/323714"
+  }
+ ]
+}

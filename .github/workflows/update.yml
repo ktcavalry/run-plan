@@ -4,10 +4,14 @@ on:
   push:
     paths:
       - 'plan.json'
-      - 'data/results.csv'
+      - 'data/**'
       - 'make_plan.py'
+      - 'fetch_races.py'
       - 'build.py'
+      - 'validate_ics.py'
       - '.github/workflows/update.yml'
+  schedule:
+    - cron: '0 1 * * *'
   workflow_dispatch:
 
 jobs:
@@ -22,18 +26,19 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Build calendar
+      - name: Build calendar and race feed
         run: |
+          python fetch_races.py
           python make_plan.py
-          python build.py           # 不 bump：seq 已由 plan.json 承载，bump 只在「人为改动课表」时用
+          python build.py
           python validate_ics.py
 
       - name: Commit rebuilt artifacts
         run: |
           git config user.name  "run-plan-bot"
           git config user.email "run-plan-bot@users.noreply.github.com"
-          if [ -n "$(git status --porcelain docs plan.json)" ]; then
-            git add docs plan.json
+          if [ -n "$(git status --porcelain docs plan.json data/races.json)" ]; then
+            git add docs plan.json data/races.json
             git commit -m "chore: rebuild calendar [skip ci]"
             git push
           else

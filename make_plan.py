@@ -8,17 +8,15 @@ RACE_NAME = '上海半马（浦东金标）'
 RACE_GOAL = '1:50:00（5\'12"/km）'
 
 def _prev():
-    """读回上一版 plan.json 的元信息 —— make_plan 只重建「课表」，
-    绝不把 seq 往回拨、也不丢掉 build.py 算出来的 zones。
-    否则 make_plan 与 build 会互相覆盖，CI 每跑一次就产生一次空提交。"""
+    """读回上一版 plan.json 的元信息（seq / zones / updated），确保 CI 重建幂等。"""
     import json as _j
     _p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plan.json')
     try:
         with open(_p, encoding='utf-8') as _f:
             _o = _j.load(_f)
     except Exception:
-        return 2, None
-    return max(2, int(_o.get('seq') or 2)), _o.get('zones')
+        return 2, None, None
+    return max(2, int(_o.get('seq') or 2)), _o.get('zones'), _o.get('updated')
 
 
 def d(w, off):
@@ -226,12 +224,12 @@ for (n, theme, vol, thu, fri, sat, q, note) in TEMPLATE:
     weeks.append(dict(w=n, start=d(n,0), end=d(n,6), theme=theme,
                       volumeKm=vol, note=note, sessions=ss))
 
-_SEQ, _ZONES = _prev()
+_SEQ, _ZONES, _UPDATED = _prev()
 
 plan = dict(
     version='v1.1.0',
     seq=_SEQ,
-    calendarName='松江冬训·半马15周',
+    calendarName='训练计划',
     raceDate=RACE_DATE,
     raceName=RACE_NAME,
     raceGoal=RACE_GOAL,
@@ -240,6 +238,8 @@ plan = dict(
 )
 if _ZONES:
     plan['zones'] = _ZONES
+if _UPDATED:
+    plan['updated'] = _UPDATED
 
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plan.json')
 with open(out, 'w', encoding='utf-8', newline='\n') as f:
