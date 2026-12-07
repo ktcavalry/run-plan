@@ -225,6 +225,12 @@ def fold_line(line):
     return b'\r\n'.join(out)
 
 
+def dtstamp(seq):
+    """确定性 DTSTAMP：基准 2026-12-07T00:00:00Z + seq 分钟。"""
+    base = datetime.datetime(2026, 12, 7, 0, 0, 0)
+    return (base + datetime.timedelta(minutes=int(seq))).strftime('%Y%m%dT%H%M%S')
+
+
 def make_vevents(plan, seq, zones):
     lines = []
     for w in plan['weeks']:
@@ -261,7 +267,9 @@ def make_vevents(plan, seq, zones):
             ev.append('BEGIN:VEVENT')
             ev.append('UID:' + uid)
             ev.append('SEQUENCE:%d' % seq)
-            ev.append('DTSTAMP:%sZ' % datetime.datetime.utcnow().strftime('%Y%m%dT%H%M%S'))
+            # DTSTAMP 由 seq 决定，而不是「当前时间」——这样同一 seq 重跑 build
+            # 产出完全相同的字节，CI 不会因为时间戳变化而反复产生空提交。
+            ev.append('DTSTAMP:%sZ' % dtstamp(seq))
             if allday:
                 nxt = d + datetime.timedelta(days=1)
                 ev.append('DTSTART;VALUE=DATE:' + d.strftime('%Y%m%d'))
@@ -542,7 +550,9 @@ def main():
         json.dump(plan, f, ensure_ascii=False, indent=1)
 
     ics_path, raw = write_ics(plan, seq, zones)
-    updated = datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
+    # 统一用北京时间：CI 跑在 UTC 机器上，datetime.now() 会差 8 小时
+    _tz = datetime.timezone(datetime.timedelta(hours=8))
+    updated = datetime.datetime.now(_tz).strftime('%Y-%m-%d %H:%M')
     html_path = write_html(plan, zones, seq, results, updated, zones_source)
 
     # CHANGELOG：只在「序列号变化」或「区间变化」时追加，避免 CI 重跑产生重复条目
