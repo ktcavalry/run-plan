@@ -534,7 +534,9 @@ def main():
     with open(os.path.join(HERE, 'plan.json'), encoding='utf-8') as f:
         plan = json.load(f)
 
-    seq = int(plan.get('seq') or 1)
+    old_seq = int(plan.get('seq') or 1)
+    prev_updated = plan.get('updated')
+    seq = old_seq
     if args.set_seq is not None:
         seq = args.set_seq
     elif args.bump:
@@ -550,9 +552,15 @@ def main():
         json.dump(plan, f, ensure_ascii=False, indent=1)
 
     ics_path, raw = write_ics(plan, seq, zones)
-    # 统一用北京时间：CI 跑在 UTC 机器上，datetime.now() 会差 8 小时
-    _tz = datetime.timezone(datetime.timedelta(hours=8))
-    updated = datetime.datetime.now(_tz).strftime('%Y-%m-%d %H:%M')
+    # 时间戳只在「序列号真的变了」时刷新 —— CI 每个 push 都跑 build，
+    # 若每次都写 now()，index.html 就会每天变化，产生无穷空提交。
+    # 统一用北京时间：CI 跑在 UTC 机器上，datetime.now() 会差 8 小时。
+    if seq != old_seq or not prev_updated:
+        _tz = datetime.timezone(datetime.timedelta(hours=8))
+        updated = datetime.datetime.now(_tz).strftime('%Y-%m-%d %H:%M')
+        plan['updated'] = updated
+    else:
+        updated = prev_updated
     html_path = write_html(plan, zones, seq, results, updated, zones_source)
 
     # CHANGELOG：只在「序列号变化」或「区间变化」时追加，避免 CI 重跑产生重复条目
