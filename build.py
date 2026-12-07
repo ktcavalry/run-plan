@@ -111,18 +111,28 @@ def build_zones(results):
     if not results:
         return dict(DEFAULT_ZONES), '默认区间（尚无测试数据）'
 
-    # --- 耐力锚点：取距离最长的 >=5000m 成绩 ---
-    endur = [r for r in results if r['distance_m'] >= 5000]
+    # --- 耐力锚点：按时间顺序对全部 >=5km 成绩做指数加权，得到「当前真实耐力水平」 ---
+    # 用 EWMA 而不是「取最新一条」，有两个目的：
+    #   1) 幂等 —— 同样的 results.csv 永远算出同样的区间，重跑 build 不会漂移；
+    #   2) 渐进 —— 一次好日子（或坏日子）只把锚点推动 ALPHA，不会重写整份课表。
+    endur = sorted([r for r in results if r['distance_m'] >= 5000],
+                   key=lambda r: r['date'])
     if endur:
-        anchor = max(endur, key=lambda r: (r['distance_m'], r['date']))
-        ev = vdot_from(anchor['distance_m'], anchor['seconds'])
+        ALPHA = 0.5
+        ev = vdot_from(endur[0]['distance_m'], endur[0]['seconds'])
+        series = [(endur[0]['date'], ev)]
+        for r in endur[1:]:
+            raw = vdot_from(r['distance_m'], r['seconds'])
+            ev = ev * (1 - ALPHA) + raw * ALPHA
+            series.append((r['date'], ev))
+        anchor = endur[-1]
         t_mid = t_pace_from_vdot(ev)
         scale = t_mid / REF_T
         z = scaled_zones(scale)
         z['vdot'] = round(ev, 1)
-        z['e_fast_sec'] = int(z['E'][1].replace(chr(34), '').split(chr(39))[0]) * 60
-        src = '耐力锚点 VDOT %.1f（%s %s m / %s，缩放 %.3f）' % (
-            ev, anchor['date'], int(anchor['distance_m']), fmt_pace(anchor['seconds']), scale)
+        src = '耐力锚点 VDOT %.1f（%d 次 >=5km 成绩 EWMA，最新 %s %s m / %s，缩放 %.3f）' % (
+            ev, len(endur), anchor['date'], int(anchor['distance_m']),
+            fmt_pace(anchor['seconds']), scale)
     else:
         z = dict(DEFAULT_ZONES)
         src = '默认区间（还没有 >=5km 的测试成绩）'
