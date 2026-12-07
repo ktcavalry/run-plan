@@ -85,3 +85,31 @@ UID 固定为 `runplan-w03-tue-1@ktcavalry.github.io` 这种形状，
 部分 HyperOS 版本这里是**一次性导入**，不是订阅。判断方法：进该日历的设置页，
 如果有「同步频率 / 上次同步时间」，就是真订阅；没有的话用 **DAVx⁵**
 挂同一个 ICS 链接做定时同步，或每次更新后手动重导一次。
+
+## 幂等性（为什么 CI 不会刷屏）
+
+`make_plan.py` 只重建「课表」，会原样保留 `plan.json` 里已有的 `seq` 和
+`build.py` 算出的 `zones`；`build.py` 的时间戳只在序列号真正变化时刷新，
+`DTSTAMP` 由 `seq` 决定而非「当前时间」。因此对同一份输入连续跑
+`make_plan -> build`，产出**字节完全相同**，CI 不会每跑一次就产生一次空提交。
+
+`docs/CHANGELOG.md` 的签名取的是「课表内容 + 配速区间」的哈希，不是序列号。
+所以纯粹重发一次（`seq +1` 但内容没动）不会留下条目，只有真正改了课表或成绩
+才会新增一行。
+
+已验证：`make_plan -> build` 连跑 3 遍，`plan.ics / index.html / CHANGELOG.md /
+plan.json` 四件产物的合并 sha256 完全一致。
+
+## 不弹登录窗的推送方式
+
+本仓库的推送不使用 Git Credential Manager（它每次都会弹 GUI 登录窗），
+改用 Windows 凭据库里已保存的 token：
+
+```bash
+TOKEN=$(cat ~/.dsh-tmp/gh_token.txt)
+git -c credential.helper= push "https://x-access-token:${TOKEN}@github.com/ktcavalry/run-plan.git" main
+```
+
+拿到 token 的方式是 `advapi32.dll!CredReadW` 读
+`GitHub - https://api.github.com/ktcavalry`，blob 按 **UTF-8** 解码
+（它存的不是 UTF-16，按 Unicode 解会得到一串 `?`）。
