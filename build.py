@@ -17,6 +17,8 @@ build.py —— 把 plan.json（+ 可选的 data/results.csv）编译成：
 import json, os, sys, csv, datetime, argparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+NL = '\n'
+NLNL = '\n\n'
 DOCS = os.path.join(HERE, 'docs')
 TZID = 'Asia/Shanghai'
 UID_DOMAIN = 'ktcavalry.github.io'
@@ -543,22 +545,33 @@ def main():
     updated = datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
     html_path = write_html(plan, zones, seq, results, updated, zones_source)
 
-    # CHANGELOG
+    # CHANGELOG：只在「序列号变化」或「区间变化」时追加，避免 CI 重跑产生重复条目
     ch_path = os.path.join(DOCS, 'CHANGELOG.md')
     old = ''
     if os.path.exists(ch_path):
         old = open(ch_path, encoding='utf-8').read()
-    entry = ('## seq.%d — %s\n\n- 区间来源：%s\n- E %s–%s ｜ T %s–%s ｜ I %s–%s ｜ R %s–%s\n'
-             '- 事件数：%d ｜ ICS 字节：%d\n\n'
-             % (seq, updated, zones_source, zones['E'][0], zones['E'][1],
-                zones['T'][0], zones['T'][1], zones['I'][0], zones['I'][1],
-                zones['R'][0], zones['R'][1],
-                sum(len(w['sessions']) for w in plan['weeks']), len(raw)))
-    header = '# 课表变更记录\n\n'
-    if old.startswith('# '):
-        old = old.split('\n', 2)[-1].lstrip('\n')
-    with open(ch_path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(header + entry + old)
+    sig = '%s|%s|%s' % (seq, zones['vdot'], zones['T'])
+    marker = '<!-- sig:%s -->' % sig
+    if marker in old:
+        print('CHANGE: 无实质变化，不追加')
+    else:
+        entry = (
+            '## seq.%d — %s' + NLNL +
+            marker + NLNL +
+            '- 区间来源：%s' + NL +
+            '- E %s–%s ｜ T %s–%s ｜ I %s–%s ｜ R %s–%s' + NL +
+            '- 事件数：%d ｜ ICS 字节：%d' + NLNL
+        ) % (seq, updated, zones_source,
+             zones['E'][0], zones['E'][1], zones['T'][0], zones['T'][1],
+             zones['I'][0], zones['I'][1], zones['R'][0], zones['R'][1],
+             sum(len(w['sessions']) for w in plan['weeks']), len(raw))
+        body = old
+        if body.startswith('# '):
+            parts = body.split(NL, 2)
+            body = parts[2] if len(parts) > 2 else ''
+        with open(ch_path, 'w', encoding='utf-8', newline=NL) as f:
+            f.write('# 课表变更记录' + NLNL + entry + body)
+        print('CHANGE:', ch_path)
 
     # 校验
     n_lf = raw.count(b'\n')
@@ -575,7 +588,6 @@ def main():
           % (zones['E'][0], zones['E'][1], zones['T'][0], zones['T'][1],
              zones['I'][0], zones['I'][1], zones['R'][0], zones['R'][1]))
     print('HTML  :', html_path)
-    print('CHANGE:', ch_path)
 
 
 if __name__ == '__main__':

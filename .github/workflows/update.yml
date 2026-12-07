@@ -25,7 +25,7 @@ jobs:
       - name: Build calendar
         run: |
           python make_plan.py
-          python build.py --bump
+          python build.py           # 不 bump：seq 已由 plan.json 承载，bump 只在「人为改动课表」时用
           python validate_ics.py
 
       - name: Commit rebuilt artifacts

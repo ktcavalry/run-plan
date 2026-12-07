@@ -7,6 +7,18 @@ RACE_DATE = '2027-03-21'
 RACE_NAME = '上海半马（浦东金标）'
 RACE_GOAL = '1:50:00（5\'12"/km）'
 
+def _keep_seq():
+    """保留 plan.json 里已有的 seq —— make_plan 只重建课表，绝不把序列号往回拨。
+    序列号回退会让日历把新事件当成「旧版本」而拒收覆盖。"""
+    import json as _j
+    _p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plan.json')
+    try:
+        with open(_p, encoding='utf-8') as _f:
+            return max(2, int(_j.load(_f).get('seq') or 2))
+    except Exception:
+        return 2
+
+
 def d(w, off):
     return (START + datetime.timedelta(days=7 * (w - 1) + off)).isoformat()
 
@@ -214,7 +226,7 @@ for (n, theme, vol, thu, fri, sat, q, note) in TEMPLATE:
 
 plan = dict(
     version='v1.1.0',
-    seq=2,
+    seq=_keep_seq(),
     calendarName='松江冬训·半马15周',
     raceDate=RACE_DATE,
     raceName=RACE_NAME,
