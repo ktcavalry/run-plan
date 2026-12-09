@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07 15:43",
+ "fetchedAt": "2026-12-08 19:47",
  "races": [
   {
    "id": "zc-83246",
@@ -111,9 +111,9 @@
    "city": "四川 攀枝花市 盐边县 盐边县南入口",
    "region": "国内",
    "tags": [],
-   "regStatus": "即将报名（12-08 10:00）",
-   "regOpen": "2026-12-08 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-10 23:59）",
+   "regOpen": null,
+   "regEnd": "2027-01-10 23:59",
    "url": "https://zuicool.com/event/58261",
    "pinned": false
   },
@@ -178,9 +178,9 @@
     "田协认证",
     "A类"
    ],
-   "regStatus": "即将报名（12-08 10:00）",
-   "regOpen": "2026-12-08 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 12-31 17:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-31 17:00",
    "url": "https://zuicool.com/event/21203",
    "pinned": false
   },
@@ -312,19 +312,29 @@
  ],
  "news": [
   {
+   "date": "2026-12-08",
+   "title": "冬跑逐风，步步锐进！2027北京·冬季长跑嘉年华 报名开启",
+   "url": "https://www.zuicool.com/news/archives/323933"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "2027海澜之家无锡马拉松，12月8日10点报名开启",
+   "url": "https://www.zuicool.com/news/archives/323900"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "2027海澜之家无锡马拉松 竞赛规程",
+   "url": "https://www.zuicool.com/news/archives/323893"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "2027海澜之家无锡马拉松 报名须知",
+   "url": "https://www.zuicool.com/news/archives/323890"
+  },
+  {
    "date": "2026-12-07",
    "title": "暖冬之约，川内首跑！2027攀枝花·盐边半程马拉松，12月8日10点开启报名",
    "url": "https://www.zuicool.com/news/archives/323725"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "2027上海马拉松 官宣定档",
-   "url": "https://www.zuicool.com/news/archives/323730"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "喜迎新年！2027天津西青郊野迎新长跑赛 报名开启",
-   "url": "https://www.zuicool.com/news/archives/323714"
   }
  ]
 }

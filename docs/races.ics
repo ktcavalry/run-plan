@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-07 1
- 5:43
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-08 1
+ 9:47
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -152,29 +152,11 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:【赛事】2027攀枝花·盐边半程马拉松
 DESCRIPTION:地点：四川 攀枝花市 盐边县 盐边县南入口（国
- 内）\n级别：路跑\n报名：即将报名（12-08 10:00）\n详情：
- https://zuicool.com/event/58261
+ 内）\n级别：路跑\n报名：报名中（截止 01-10 23:59）\n详
+ 情：https://zuicool.com/event/58261
 LOCATION:四川 攀枝花市 盐边县 盐边县南入口
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/58261
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:regopen-zc-58261@ktcavalry.github.io
-SEQUENCE:14
-DTSTAMP:20261207T001400Z
-LAST-MODIFIED:20261207T001400Z
-DTSTART;TZID=Asia/Shanghai:20261208T100000
-DTEND;TZID=Asia/Shanghai:20261208T103000
-SUMMARY:【报名开启】2027攀枝花·盐边半程马拉松
-DESCRIPTION:比赛日期：2027-01-17\n地点：四川 攀枝花市 盐边
- 县 盐边县南入口\n链接：https://zuicool.com/event/58261
-CATEGORIES:马拉松报名
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:【报名开启】2027攀枝花·盐边半程马拉松
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -248,8 +230,8 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:【赛事】2027海澜之家无锡马拉松
 DESCRIPTION:地点：江苏 无锡市 滨湖区 太湖大道隐秀路路口
- （江浙沪）\n级别：金标 / 田协认证 / A类\n报名：即将报
- 名（12-08 10:00）\n详情：https://zuicool.com/event/21203
+ （江浙沪）\n级别：金标 / 田协认证 / A类\n报名：报名中
+ （截止 12-31 17:00）\n详情：https://zuicool.com/event/21203
 LOCATION:江苏 无锡市 滨湖区 太湖大道隐秀路路口
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/21203
@@ -257,24 +239,6 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027海澜之家无锡马拉松
-END:VALARM
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:regopen-zc-21203@ktcavalry.github.io
-SEQUENCE:14
-DTSTAMP:20261207T001400Z
-LAST-MODIFIED:20261207T001400Z
-DTSTART;TZID=Asia/Shanghai:20261208T100000
-DTEND;TZID=Asia/Shanghai:20261208T103000
-SUMMARY:【报名开启】2027海澜之家无锡马拉松
-DESCRIPTION:比赛日期：2027-03-14\n地点：江苏 无锡市 滨湖区 
- 太湖大道隐秀路路口\n链接：https://zuicool.com/event/21203
-CATEGORIES:马拉松报名
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:【报名开启】2027海澜之家无锡马拉松
 END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -432,15 +396,18 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:14
 DTSTAMP:20261207T001400Z
 LAST-MODIFIED:20261207T001400Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:【资讯】马拉松最新动态（3 条）
-DESCRIPTION:2026-12-07 · 暖冬之约，川内首跑！2027攀枝花·盐
- 边半程马拉松，12月8日10点开启报名\nhttps://www.zuicool.com/n
- ews/archives/323725\n\n2026-12-06 · 2027上海马拉松 官宣定档\nhtt
- ps://www.zuicool.com/news/archives/323730\n\n2026-12-04 · 喜迎新年！
- 2027天津西青郊野迎新长跑赛 报名开启\nhttps://www.zuicool.co
- m/news/archives/323714
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【资讯】马拉松最新动态（5 条）
+DESCRIPTION:2026-12-08 · 冬跑逐风，步步锐进！2027北京·冬季
+ 长跑嘉年华 报名开启\nhttps://www.zuicool.com/news/archives/323933
+ \n\n2026-12-08 · 2027海澜之家无锡马拉松，12月8日10点报名
+ 开启\nhttps://www.zuicool.com/news/archives/323900\n\n2026-12-08 · 2027
+ 海澜之家无锡马拉松 竞赛规程\nhttps://www.zuicool.com/news/arc
+ hives/323893\n\n2026-12-08 · 2027海澜之家无锡马拉松 报名须知
+ \nhttps://www.zuicool.com/news/archives/323890\n\n2026-12-07 · 暖冬之
+ 约，川内首跑！2027攀枝花·盐边半程马拉松，12月8日10点
+ 开启报名\nhttps://www.zuicool.com/news/archives/323725
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
