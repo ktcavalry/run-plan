@@ -1,21 +1,6 @@
 {
- "fetchedAt": "2026-12-09 19:35",
+ "fetchedAt": "2026-12-10 23:14",
  "races": [
-  {
-   "id": "zc-83246",
-   "name": "2026海口马拉松",
-   "date": "2026-12-27",
-   "city": "海南 海口市 琼山区 日月广场",
-   "region": "国内",
-   "tags": [
-    "C类"
-   ],
-   "regStatus": "报名中（截止 12-15 18:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-15 18:00",
-   "url": "https://zuicool.com/event/83246",
-   "pinned": false
-  },
   {
    "id": "zc-33167",
    "name": "2026湖南江永半程马拉松",
@@ -56,19 +41,6 @@
    "regOpen": null,
    "regEnd": "2026-12-20 23:59",
    "url": "https://zuicool.com/event/21905",
-   "pinned": false
-  },
-  {
-   "id": "zc-37017",
-   "name": "2027泉州石狮半程马拉松",
-   "date": "2027-01-02",
-   "city": "福建 泉州市 石狮市 泰禾广场附近",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-10 18:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-10 18:00",
-   "url": "https://zuicool.com/event/37017",
    "pinned": false
   },
   {
