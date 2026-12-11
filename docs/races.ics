@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-10 2
- 3:14
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-12 0
+ 0:16
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -396,17 +396,11 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:15
 DTSTAMP:20261207T001500Z
 LAST-MODIFIED:20261207T001500Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:【资讯】马拉松最新动态（4 条）
-DESCRIPTION:2026-12-09 · 完赛送江永香柚一箱！2026湖南江永半
- 程马拉松 报名开启\nhttps://www.zuicool.com/news/archives/324029\n\
- n2026-12-09 · 2027重庆铜梁马拉松 报名开启\nhttps://www.zuicool
- .com/news/archives/324018\n\n2026-12-08 · 云南玉溪迎新跑！2027年
- 庆元旦环星云湖长跑赛，12月9日10点开启报名！\nhttps://ww
- w.zuicool.com/news/archives/323987\n\n2026-12-08 · 跑步+助农！每人
- 送5斤橙子！2027北京日新月异新年跑（北京新年长跑节）
- 报名开启\nhttps://www.zuicool.com/news/archives/323977
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:【资讯】马拉松最新动态（1 条）
+DESCRIPTION:2026-12-11 · 河南商丘·2027迎新年10公里长跑，12月
+ 12日10点开启报名\nhttps://www.zuicool.com/news/archives/324363
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
