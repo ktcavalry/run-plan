@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12 20:13",
+ "fetchedAt": "2026-12-14 23:29",
  "races": [
   {
    "id": "zc-33167",
@@ -215,6 +215,22 @@
    "pinned": true
   },
   {
+   "id": "zc-79117",
+   "name": "2027中国银行武汉马拉松",
+   "date": "2027-03-21",
+   "city": "湖北 武汉市 沿江大道三阳路口",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 12-25 14:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-25 14:00",
+   "url": "https://zuicool.com/event/79117",
+   "pinned": false
+  },
+  {
    "id": "pinned-yangzhou-half-2027",
    "name": "2027 扬州鉴真半程马拉松",
    "date": "2027-03-28",
@@ -310,9 +326,19 @@
  ],
  "news": [
   {
-   "date": "2026-12-11",
-   "title": "河南商丘·2027迎新年10公里长跑 报名开启",
-   "url": "https://www.zuicool.com/news/archives/324363"
+   "date": "2026-12-14",
+   "title": "2027中国银行武汉马拉松 预报名开启",
+   "url": "https://www.zuicool.com/news/archives/324595"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "竞赛规程 | 2027中国银行武汉马拉松",
+   "url": "https://www.zuicool.com/news/archives/324590"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "报名须知 | 2027中国银行武汉马拉松",
+   "url": "https://www.zuicool.com/news/archives/324585"
   }
  ]
 }

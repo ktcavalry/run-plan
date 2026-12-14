@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-12 2
- 0:13
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-14 2
+ 3:29
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -285,6 +285,22 @@ END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:race-zc-79117@ktcavalry.github.io
+SEQUENCE:16
+DTSTAMP:20261207T001600Z
+LAST-MODIFIED:20261207T001600Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:【赛事】2027中国银行武汉马拉松
+DESCRIPTION:地点：湖北 武汉市 沿江大道三阳路口（国内）\
+ n级别：田协认证 / A类\n报名：报名中（截止 12-25 14:00）\
+ n详情：https://zuicool.com/event/79117
+LOCATION:湖北 武汉市 沿江大道三阳路口
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/79117
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:race-pinned-yangzhou-half-2027@ktcavalry.github.io
 SEQUENCE:16
 DTSTAMP:20261207T001600Z
@@ -396,11 +412,14 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:16
 DTSTAMP:20261207T001600Z
 LAST-MODIFIED:20261207T001600Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:【资讯】马拉松最新动态（1 条）
-DESCRIPTION:2026-12-11 · 河南商丘·2027迎新年10公里长跑 报名
- 开启\nhttps://www.zuicool.com/news/archives/324363
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:【资讯】马拉松最新动态（3 条）
+DESCRIPTION:2026-12-14 · 2027中国银行武汉马拉松 预报名开启\n
+ https://www.zuicool.com/news/archives/324595\n\n2026-12-14 · 竞赛规程
+  | 2027中国银行武汉马拉松\nhttps://www.zuicool.com/news/archives/
+ 324590\n\n2026-12-14 · 报名须知 | 2027中国银行武汉马拉松\nht
+ tps://www.zuicool.com/news/archives/324585
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
