@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14 23:29",
+ "fetchedAt": "2026-12-16 04:09",
  "races": [
   {
    "id": "zc-33167",
@@ -58,19 +58,6 @@
    "regEnd": null,
    "url": "https://www.cqmarathon.com/",
    "pinned": true
-  },
-  {
-   "id": "zc-76811",
-   "name": "2027人民保险茂名马拉松赛",
-   "date": "2027-01-10",
-   "city": "广东 茂名市 中国第一滩景区",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-15 18:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-15 18:00",
-   "url": "https://zuicool.com/event/76811",
-   "pinned": false
   },
   {
    "id": "zc-86038",
@@ -147,6 +134,32 @@
    "regOpen": null,
    "regEnd": "2027-01-24 23:59",
    "url": "https://zuicool.com/event/38416",
+   "pinned": false
+  },
+  {
+   "id": "zc-55812",
+   "name": "2027南京溧水半程马拉松",
+   "date": "2027-03-07",
+   "city": "江苏 南京市 溧水区 致远路与涌泉路交叉口",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "即将报名（12-18 18:00）",
+   "regOpen": "2026-12-18 18:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/55812",
+   "pinned": false
+  },
+  {
+   "id": "zc-14103",
+   "name": "2027宁海马拉松",
+   "date": "2027-03-07",
+   "city": "浙江 宁波市 宁海县 西门城楼",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "即将报名（12-18 10:00）",
+   "regOpen": "2026-12-18 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/14103",
    "pinned": false
   },
   {
@@ -228,6 +241,19 @@
    "regOpen": null,
    "regEnd": "2026-12-25 14:00",
    "url": "https://zuicool.com/event/79117",
+   "pinned": false
+  },
+  {
+   "id": "zc-18731",
+   "name": "2027济宁银行·济宁马拉松",
+   "date": "2027-03-21",
+   "city": "山东 济宁市 任城区 济宁体育馆南门",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "即将报名（12-16 10:00）",
+   "regOpen": "2026-12-16 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/18731",
    "pinned": false
   },
   {
@@ -326,19 +352,14 @@
  ],
  "news": [
   {
-   "date": "2026-12-14",
-   "title": "2027中国银行武汉马拉松 预报名开启",
-   "url": "https://www.zuicool.com/news/archives/324595"
+   "date": "2026-12-15",
+   "title": "2027宁海马拉松，12月18日10点开启预报名",
+   "url": "https://www.zuicool.com/news/archives/324669"
   },
   {
-   "date": "2026-12-14",
-   "title": "竞赛规程 | 2027中国银行武汉马拉松",
-   "url": "https://www.zuicool.com/news/archives/324590"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "报名须知 | 2027中国银行武汉马拉松",
-   "url": "https://www.zuicool.com/news/archives/324585"
+   "date": "2026-12-15",
+   "title": "2027济宁银行·济宁马拉松，12月16日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/324661"
   }
  ]
 }
