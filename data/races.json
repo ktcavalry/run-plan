@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16 04:09",
+ "fetchedAt": "2026-12-16 20:13",
  "races": [
   {
    "id": "zc-33167",
@@ -58,6 +58,19 @@
    "regEnd": null,
    "url": "https://www.cqmarathon.com/",
    "pinned": true
+  },
+  {
+   "id": "zc-76811",
+   "name": "2027人民保险茂名马拉松赛",
+   "date": "2027-01-10",
+   "city": "广东 茂名市 中国第一滩景区",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 12-20 18:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-20 18:00",
+   "url": "https://zuicool.com/event/76811",
+   "pinned": false
   },
   {
    "id": "zc-86038",
@@ -247,12 +260,12 @@
    "id": "zc-18731",
    "name": "2027济宁银行·济宁马拉松",
    "date": "2027-03-21",
-   "city": "山东 济宁市 任城区 济宁体育馆南门",
+   "city": "山东 济宁市",
    "region": "国内",
    "tags": [],
-   "regStatus": "即将报名（12-16 10:00）",
-   "regOpen": "2026-12-16 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 02-23 10:00）",
+   "regOpen": null,
+   "regEnd": "2027-02-23 10:00",
    "url": "https://zuicool.com/event/18731",
    "pinned": false
   },
