@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16 20:13",
+ "fetchedAt": "2026-12-17 15:01",
  "races": [
   {
    "id": "zc-33167",
@@ -286,6 +286,19 @@
    "pinned": true
   },
   {
+   "id": "zc-58876",
+   "name": "2027靖和富平半程马拉松",
+   "date": "2027-03-28",
+   "city": "陕西 渭南市 富平县 富平县体育综合运动中心",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 12-31 17:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-31 17:00",
+   "url": "https://zuicool.com/event/58876",
+   "pinned": false
+  },
+  {
    "id": "zc-95996",
    "name": "2027伦敦马拉松",
    "date": "2027-04-25",
@@ -365,14 +378,9 @@
  ],
  "news": [
   {
-   "date": "2026-12-15",
-   "title": "2027宁海马拉松，12月18日10点开启预报名",
-   "url": "https://www.zuicool.com/news/archives/324669"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "2027济宁银行·济宁马拉松，12月16日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/324661"
+   "date": "2026-12-17",
+   "title": "2027靖和富平半程马拉松，12月17日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/324932"
   }
  ]
 }
