@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17 15:01",
+ "fetchedAt": "2026-12-18 14:26",
  "races": [
   {
    "id": "zc-33167",
@@ -29,19 +29,6 @@
    "regEnd": "2026-12-06 23:59",
    "url": "https://www.zuicool.com/events",
    "pinned": true
-  },
-  {
-   "id": "zc-21905",
-   "name": "2027中缅瑞丽—木姐跨国半程马拉松",
-   "date": "2027-01-02",
-   "city": "云南 德宏傣族景颇族自治州 瑞丽市 姐告金龙御隆湾国际酒店",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-20 23:59）",
-   "regOpen": null,
-   "regEnd": "2026-12-20 23:59",
-   "url": "https://zuicool.com/event/21905",
-   "pinned": false
   },
   {
    "id": "pinned-chongqing-2027",
@@ -169,10 +156,36 @@
    "city": "浙江 宁波市 宁海县 西门城楼",
    "region": "江浙沪",
    "tags": [],
-   "regStatus": "即将报名（12-18 10:00）",
-   "regOpen": "2026-12-18 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-05 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 17:00",
    "url": "https://zuicool.com/event/14103",
+   "pinned": false
+  },
+  {
+   "id": "zc-52439",
+   "name": "2027龙湾农商银行·温州龙湾半程马拉松",
+   "date": "2027-03-07",
+   "city": "浙江 温州市 龙湾区 温州奥体中心",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-03 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-03 17:00",
+   "url": "https://zuicool.com/event/52439",
+   "pinned": false
+  },
+  {
+   "id": "zc-98192",
+   "name": "2027南京半程马拉松",
+   "date": "2027-03-14",
+   "city": "江苏 南京市 建邺区 中新南京生态科技岛",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "即将报名（12-21 10:00）",
+   "regOpen": "2026-12-21 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/98192",
    "pinned": false
   },
   {
@@ -286,6 +299,32 @@
    "pinned": true
   },
   {
+   "id": "zc-48608",
+   "name": "2027盐城马拉松",
+   "date": "2027-03-28",
+   "city": "江苏 盐城市 盐都区 盐城市奥体中心体育场北门",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-05 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 17:00",
+   "url": "https://zuicool.com/event/48608",
+   "pinned": false
+  },
+  {
+   "id": "zc-39418",
+   "name": "2027芜湖马拉松",
+   "date": "2027-03-28",
+   "city": "安徽 芜湖市 湾沚区 芜湖航空新城运动中心",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-22 16:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-22 16:00",
+   "url": "https://zuicool.com/event/39418",
+   "pinned": false
+  },
+  {
    "id": "zc-58876",
    "name": "2027靖和富平半程马拉松",
    "date": "2027-03-28",
@@ -378,9 +417,44 @@
  ],
  "news": [
   {
-   "date": "2026-12-17",
-   "title": "2027靖和富平半程马拉松，12月17日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/324932"
+   "date": "2026-12-18",
+   "title": "竞赛规程 | 2027盐城马拉松",
+   "url": "https://www.zuicool.com/news/archives/325125"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "报名须知 | 2027盐城马拉松",
+   "url": "https://www.zuicool.com/news/archives/325121"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "报名须知 | 2027芜湖马拉松",
+   "url": "https://www.zuicool.com/news/archives/325118"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "竞赛规程 | 2027芜湖马拉松",
+   "url": "https://www.zuicool.com/news/archives/325112"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "竞赛规程 | 2027宁海马拉松",
+   "url": "https://www.zuicool.com/news/archives/325096"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "报名须知 | 2027宁海马拉松",
+   "url": "https://www.zuicool.com/news/archives/325092"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "竞赛规程 | 2027温州龙湾半程马拉松",
+   "url": "https://www.zuicool.com/news/archives/325051"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "报名须知 | 2027温州龙湾半程马拉松",
+   "url": "https://www.zuicool.com/news/archives/325046"
   }
  ]
 }
