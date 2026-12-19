@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18 14:26",
+ "fetchedAt": "2026-12-19 14:02",
  "races": [
   {
    "id": "zc-33167",
@@ -77,19 +77,6 @@
    "pinned": false
   },
   {
-   "id": "zc-58261",
-   "name": "2027攀枝花·盐边半程马拉松",
-   "date": "2027-01-17",
-   "city": "四川 攀枝花市 盐边县 盐边县南入口",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 01-10 23:59）",
-   "regOpen": null,
-   "regEnd": "2027-01-10 23:59",
-   "url": "https://zuicool.com/event/58261",
-   "pinned": false
-  },
-  {
    "id": "zc-63554",
    "name": "2027紫金农商银行南京仙林半程马拉松",
    "date": "2027-02-28",
@@ -100,7 +87,7 @@
     "A类",
     "精英标"
    ],
-   "regStatus": "报名中（截止 12-18 18:00）",
+   "regStatus": "报名已截止",
    "regOpen": null,
    "regEnd": "2026-12-18 18:00",
    "url": "https://zuicool.com/event/63554",
@@ -143,9 +130,9 @@
    "city": "江苏 南京市 溧水区 致远路与涌泉路交叉口",
    "region": "江浙沪",
    "tags": [],
-   "regStatus": "即将报名（12-18 18:00）",
-   "regOpen": "2026-12-18 18:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-15 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-15 18:00",
    "url": "https://zuicool.com/event/55812",
    "pinned": false
   },
@@ -186,22 +173,6 @@
    "regOpen": "2026-12-21 10:00",
    "regEnd": null,
    "url": "https://zuicool.com/event/98192",
-   "pinned": false
-  },
-  {
-   "id": "zc-66254",
-   "name": "2027桐乡半程马拉松",
-   "date": "2027-03-14",
-   "city": "浙江 嘉兴市 桐乡市 桐乡市全民健身中心暨李宁体育园",
-   "region": "江浙沪",
-   "tags": [
-    "田协认证",
-    "A类"
-   ],
-   "regStatus": "报名中（截止 12-18 18:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-18 18:00",
-   "url": "https://zuicool.com/event/66254",
    "pinned": false
   },
   {
