@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19 14:02",
+ "fetchedAt": "2026-12-21 15:04",
  "races": [
   {
    "id": "zc-33167",
@@ -47,19 +47,6 @@
    "pinned": true
   },
   {
-   "id": "zc-76811",
-   "name": "2027人民保险茂名马拉松赛",
-   "date": "2027-01-10",
-   "city": "广东 茂名市 中国第一滩景区",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-20 18:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-20 18:00",
-   "url": "https://zuicool.com/event/76811",
-   "pinned": false
-  },
-  {
    "id": "zc-86038",
    "name": "2027建发厦门马拉松赛",
    "date": "2027-01-10",
@@ -91,23 +78,6 @@
    "regOpen": null,
    "regEnd": "2026-12-18 18:00",
    "url": "https://zuicool.com/event/63554",
-   "pinned": false
-  },
-  {
-   "id": "zc-28600",
-   "name": "2027眉山仁寿半程马拉松暨跑遍四川（眉山站）",
-   "date": "2027-02-28",
-   "city": "四川 眉山市 仁寿县 仁寿体育场",
-   "region": "国内",
-   "tags": [
-    "白金标",
-    "田协认证",
-    "A类"
-   ],
-   "regStatus": "报名中（截止 12-20 22:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-20 22:00",
-   "url": "https://zuicool.com/event/28600",
    "pinned": false
   },
   {
@@ -169,9 +139,9 @@
    "city": "江苏 南京市 建邺区 中新南京生态科技岛",
    "region": "江浙沪",
    "tags": [],
-   "regStatus": "即将报名（12-21 10:00）",
-   "regOpen": "2026-12-21 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-04 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-04 18:00",
    "url": "https://zuicool.com/event/98192",
    "pinned": false
   },
@@ -207,6 +177,22 @@
    "regEnd": null,
    "url": "https://www.shang-ma.com/",
    "pinned": true
+  },
+  {
+   "id": "zc-58481",
+   "name": "2027奉化马拉松",
+   "date": "2027-03-21",
+   "city": "浙江 宁波市 奉化区 体育中心西一门（桥东岸路）",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "即将报名（12-22 10:00）",
+   "regOpen": "2026-12-22 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/58481",
+   "pinned": false
   },
   {
    "id": "pinned-wuhan-2027",
@@ -388,6 +374,11 @@
  ],
  "news": [
   {
+   "date": "2026-12-20",
+   "title": "2027奉化马拉松，12月22日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/325289"
+  },
+  {
    "date": "2026-12-18",
    "title": "竞赛规程 | 2027盐城马拉松",
    "url": "https://www.zuicool.com/news/archives/325125"
@@ -396,36 +387,6 @@
    "date": "2026-12-18",
    "title": "报名须知 | 2027盐城马拉松",
    "url": "https://www.zuicool.com/news/archives/325121"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "报名须知 | 2027芜湖马拉松",
-   "url": "https://www.zuicool.com/news/archives/325118"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "竞赛规程 | 2027芜湖马拉松",
-   "url": "https://www.zuicool.com/news/archives/325112"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "竞赛规程 | 2027宁海马拉松",
-   "url": "https://www.zuicool.com/news/archives/325096"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "报名须知 | 2027宁海马拉松",
-   "url": "https://www.zuicool.com/news/archives/325092"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "竞赛规程 | 2027温州龙湾半程马拉松",
-   "url": "https://www.zuicool.com/news/archives/325051"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "报名须知 | 2027温州龙湾半程马拉松",
-   "url": "https://www.zuicool.com/news/archives/325046"
   }
  ]
 }

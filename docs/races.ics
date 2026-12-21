@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-19 1
- 4:02
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-21 1
+ 5:04
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -79,22 +79,6 @@ END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:race-zc-76811@ktcavalry.github.io
-SEQUENCE:16
-DTSTAMP:20261207T001600Z
-LAST-MODIFIED:20261207T001600Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:【赛事】2027人民保险茂名马拉松赛
-DESCRIPTION:地点：广东 茂名市 中国第一滩景区（国内）\n
- 级别：路跑\n报名：报名中（截止 12-20 18:00）\n详情：http
- s://zuicool.com/event/76811
-LOCATION:广东 茂名市 中国第一滩景区
-CATEGORIES:马拉松赛程
-URL:https://zuicool.com/event/76811
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:race-zc-86038@ktcavalry.github.io
 SEQUENCE:16
 DTSTAMP:20261207T001600Z
@@ -130,23 +114,6 @@ ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027紫金农商银行南京仙林半程马拉
  松
 END:VALARM
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:race-zc-28600@ktcavalry.github.io
-SEQUENCE:16
-DTSTAMP:20261207T001600Z
-LAST-MODIFIED:20261207T001600Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:【赛事】2027眉山仁寿半程马拉松暨跑遍四川（眉山
- 站）
-DESCRIPTION:地点：四川 眉山市 仁寿县 仁寿体育场（国内）
- \n级别：白金标 / 田协认证 / A类\n报名：报名中（截止 12
- -20 22:00）\n详情：https://zuicool.com/event/28600
-LOCATION:四川 眉山市 仁寿县 仁寿体育场
-CATEGORIES:马拉松赛程
-URL:https://zuicool.com/event/28600
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -238,8 +205,8 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:【赛事】2027南京半程马拉松
 DESCRIPTION:地点：江苏 南京市 建邺区 中新南京生态科技岛
- （江浙沪）\n级别：路跑\n报名：即将报名（12-21 10:00）\n
- 详情：https://zuicool.com/event/98192
+ （江浙沪）\n级别：路跑\n报名：报名中（截止 01-04 18:00
+ ）\n详情：https://zuicool.com/event/98192
 LOCATION:江苏 南京市 建邺区 中新南京生态科技岛
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/98192
@@ -247,24 +214,6 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027南京半程马拉松
-END:VALARM
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:regopen-zc-98192@ktcavalry.github.io
-SEQUENCE:16
-DTSTAMP:20261207T001600Z
-LAST-MODIFIED:20261207T001600Z
-DTSTART;TZID=Asia/Shanghai:20261221T100000
-DTEND;TZID=Asia/Shanghai:20261221T103000
-SUMMARY:【报名开启】2027南京半程马拉松
-DESCRIPTION:比赛日期：2027-03-14\n地点：江苏 南京市 建邺区 
- 中新南京生态科技岛\n链接：https://zuicool.com/event/98192
-CATEGORIES:马拉松报名
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:【报名开启】2027南京半程马拉松
 END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -307,6 +256,46 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027 上海半程马拉松（目标主赛）
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-58481@ktcavalry.github.io
+SEQUENCE:16
+DTSTAMP:20261207T001600Z
+LAST-MODIFIED:20261207T001600Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:【赛事】2027奉化马拉松
+DESCRIPTION:地点：浙江 宁波市 奉化区 体育中心西一门（桥
+ 东岸路）（江浙沪）\n级别：田协认证 / A类\n报名：即将
+ 报名（12-22 10:00）\n详情：https://zuicool.com/event/58481
+LOCATION:浙江 宁波市 奉化区 体育中心西一门（桥东岸路）
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/58481
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明日赛事：2027奉化马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-58481@ktcavalry.github.io
+SEQUENCE:16
+DTSTAMP:20261207T001600Z
+LAST-MODIFIED:20261207T001600Z
+DTSTART;TZID=Asia/Shanghai:20261222T100000
+DTEND;TZID=Asia/Shanghai:20261222T103000
+SUMMARY:【报名开启】2027奉化马拉松
+DESCRIPTION:比赛日期：2027-03-21\n地点：浙江 宁波市 奉化区 
+ 体育中心西一门（桥东岸路）\n链接：https://zuicool.com/even
+ t/58481
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】2027奉化马拉松
 END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -533,18 +522,14 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:16
 DTSTAMP:20261207T001600Z
 LAST-MODIFIED:20261207T001600Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:【资讯】马拉松最新动态（6 条）
-DESCRIPTION:2026-12-18 · 竞赛规程 | 2027盐城马拉松\nhttps://www.z
- uicool.com/news/archives/325125\n\n2026-12-18 · 报名须知 | 2027盐城
- 马拉松\nhttps://www.zuicool.com/news/archives/325121\n\n2026-12-18 · 
- 报名须知 | 2027芜湖马拉松\nhttps://www.zuicool.com/news/archives/
- 325118\n\n2026-12-18 · 竞赛规程 | 2027芜湖马拉松\nhttps://www.zu
- icool.com/news/archives/325112\n\n2026-12-18 · 竞赛规程 | 2027宁海
- 马拉松\nhttps://www.zuicool.com/news/archives/325096\n\n2026-12-18 · 
- 报名须知 | 2027宁海马拉松\nhttps://www.zuicool.com/news/archives/
- 325092
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:【资讯】马拉松最新动态（3 条）
+DESCRIPTION:2026-12-20 · 2027奉化马拉松，12月22日10点开启报名
+ \nhttps://www.zuicool.com/news/archives/325289\n\n2026-12-18 · 竞赛规
+ 程 | 2027盐城马拉松\nhttps://www.zuicool.com/news/archives/325125\n\
+ n2026-12-18 · 报名须知 | 2027盐城马拉松\nhttps://www.zuicool.com
+ /news/archives/325121
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
