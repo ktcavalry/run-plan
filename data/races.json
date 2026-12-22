@@ -1,19 +1,6 @@
 {
- "fetchedAt": "2026-12-21 15:04",
+ "fetchedAt": "2026-12-22 15:28",
  "races": [
-  {
-   "id": "zc-33167",
-   "name": "2026湖南江永半程马拉松",
-   "date": "2026-12-27",
-   "city": "湖南 永州市 江永县 三千文化广场",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-21 17:30）",
-   "regOpen": null,
-   "regEnd": "2026-12-21 17:30",
-   "url": "https://zuicool.com/event/33167",
-   "pinned": false
-  },
   {
    "id": "pinned-jiading-half-2027",
    "name": "2027 上海嘉定半程马拉松暨蒸蒸日上迎新跑",
@@ -78,6 +65,19 @@
    "regOpen": null,
    "regEnd": "2026-12-18 18:00",
    "url": "https://zuicool.com/event/63554",
+   "pinned": false
+  },
+  {
+   "id": "zc-98166",
+   "name": "2027科达制造·佛山马拉松",
+   "date": "2027-02-28",
+   "city": "广东 佛山市 顺德区 乐从镇 佛山世纪莲体育中心东门",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 01-05 23:59）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 23:59",
+   "url": "https://zuicool.com/event/98166",
    "pinned": false
   },
   {
@@ -182,15 +182,15 @@
    "id": "zc-58481",
    "name": "2027奉化马拉松",
    "date": "2027-03-21",
-   "city": "浙江 宁波市 奉化区 体育中心西一门（桥东岸路）",
+   "city": "浙江 宁波市 奉化区 奉化区体育中心西一门（桥东岸路）",
    "region": "江浙沪",
    "tags": [
     "田协认证",
     "A类"
    ],
-   "regStatus": "即将报名（12-22 10:00）",
-   "regOpen": "2026-12-22 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-05 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 18:00",
    "url": "https://zuicool.com/event/58481",
    "pinned": false
   },
@@ -374,19 +374,19 @@
  ],
  "news": [
   {
+   "date": "2026-12-22",
+   "title": "正月开跑，广东只此一场！2027佛山马拉松 报名开启",
+   "url": "https://www.zuicool.com/news/archives/325451"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "西湖半程马拉松｜3月21日，相约湖畔！",
+   "url": "https://www.zuicool.com/news/archives/325422"
+  },
+  {
    "date": "2026-12-20",
    "title": "2027奉化马拉松，12月22日10点开启报名",
    "url": "https://www.zuicool.com/news/archives/325289"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "竞赛规程 | 2027盐城马拉松",
-   "url": "https://www.zuicool.com/news/archives/325125"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "报名须知 | 2027盐城马拉松",
-   "url": "https://www.zuicool.com/news/archives/325121"
   }
  ]
 }
