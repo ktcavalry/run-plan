@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22 15:28",
+ "fetchedAt": "2026-12-23 15:01",
  "races": [
   {
    "id": "pinned-jiading-half-2027",
@@ -65,6 +65,19 @@
    "regOpen": null,
    "regEnd": "2026-12-18 18:00",
    "url": "https://zuicool.com/event/63554",
+   "pinned": false
+  },
+  {
+   "id": "zc-77160",
+   "name": "2027中坝酱油江油马拉松暨\"跑遍四川\"绵阳站",
+   "date": "2027-02-28",
+   "city": "四川 绵阳市 江油市 江油市体育中心",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "即将报名（12-25 10:00）",
+   "regOpen": "2026-12-25 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/77160",
    "pinned": false
   },
   {
@@ -374,19 +387,14 @@
  ],
  "news": [
   {
-   "date": "2026-12-22",
-   "title": "正月开跑，广东只此一场！2027佛山马拉松 报名开启",
-   "url": "https://www.zuicool.com/news/archives/325451"
+   "date": "2026-12-23",
+   "title": "从“新”期待！2027杭州临平半程马拉松 官宣定档",
+   "url": "https://www.zuicool.com/news/archives/325635"
   },
   {
-   "date": "2026-12-22",
-   "title": "西湖半程马拉松｜3月21日，相约湖畔！",
-   "url": "https://www.zuicool.com/news/archives/325422"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "2027奉化马拉松，12月22日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/325289"
+   "date": "2026-12-23",
+   "title": "2027中坝酱油江油马拉松暨\"跑遍四川\"绵阳站，12月25日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/325566"
   }
  ]
 }
