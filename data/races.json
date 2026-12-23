@@ -1,19 +1,6 @@
 {
- "fetchedAt": "2026-12-12 00:16",
+ "fetchedAt": "2026-12-23 15:01",
  "races": [
-  {
-   "id": "zc-33167",
-   "name": "2026湖南江永半程马拉松",
-   "date": "2026-12-27",
-   "city": "湖南 永州市 江永县 三千文化广场",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-21 17:30）",
-   "regOpen": null,
-   "regEnd": "2026-12-21 17:30",
-   "url": "https://zuicool.com/event/33167",
-   "pinned": false
-  },
   {
    "id": "pinned-jiading-half-2027",
    "name": "2027 上海嘉定半程马拉松暨蒸蒸日上迎新跑",
@@ -31,19 +18,6 @@
    "pinned": true
   },
   {
-   "id": "zc-21905",
-   "name": "2027中缅瑞丽—木姐跨国半程马拉松",
-   "date": "2027-01-02",
-   "city": "云南 德宏傣族景颇族自治州 瑞丽市 姐告金龙御隆湾国际酒店",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-20 23:59）",
-   "regOpen": null,
-   "regEnd": "2026-12-20 23:59",
-   "url": "https://zuicool.com/event/21905",
-   "pinned": false
-  },
-  {
    "id": "pinned-chongqing-2027",
    "name": "2027 重庆马拉松",
    "date": "2027-01-10",
@@ -58,19 +32,6 @@
    "regEnd": null,
    "url": "https://www.cqmarathon.com/",
    "pinned": true
-  },
-  {
-   "id": "zc-76811",
-   "name": "2027人民保险茂名马拉松赛",
-   "date": "2027-01-10",
-   "city": "广东 茂名市 中国第一滩景区",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 12-15 18:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-15 18:00",
-   "url": "https://zuicool.com/event/76811",
-   "pinned": false
   },
   {
    "id": "zc-86038",
@@ -90,19 +51,6 @@
    "pinned": false
   },
   {
-   "id": "zc-58261",
-   "name": "2027攀枝花·盐边半程马拉松",
-   "date": "2027-01-17",
-   "city": "四川 攀枝花市 盐边县 盐边县南入口",
-   "region": "国内",
-   "tags": [],
-   "regStatus": "报名中（截止 01-10 23:59）",
-   "regOpen": null,
-   "regEnd": "2027-01-10 23:59",
-   "url": "https://zuicool.com/event/58261",
-   "pinned": false
-  },
-  {
    "id": "zc-63554",
    "name": "2027紫金农商银行南京仙林半程马拉松",
    "date": "2027-02-28",
@@ -113,27 +61,36 @@
     "A类",
     "精英标"
    ],
-   "regStatus": "报名中（截止 12-18 18:00）",
+   "regStatus": "报名已截止",
    "regOpen": null,
    "regEnd": "2026-12-18 18:00",
    "url": "https://zuicool.com/event/63554",
    "pinned": false
   },
   {
-   "id": "zc-28600",
-   "name": "2027眉山仁寿半程马拉松暨跑遍四川（眉山站）",
+   "id": "zc-77160",
+   "name": "2027中坝酱油江油马拉松暨\"跑遍四川\"绵阳站",
    "date": "2027-02-28",
-   "city": "四川 眉山市 仁寿县 仁寿体育场",
+   "city": "四川 绵阳市 江油市 江油市体育中心",
    "region": "国内",
-   "tags": [
-    "白金标",
-    "田协认证",
-    "A类"
-   ],
-   "regStatus": "报名中（截止 12-20 22:00）",
+   "tags": [],
+   "regStatus": "即将报名（12-25 10:00）",
+   "regOpen": "2026-12-25 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/77160",
+   "pinned": false
+  },
+  {
+   "id": "zc-98166",
+   "name": "2027科达制造·佛山马拉松",
+   "date": "2027-02-28",
+   "city": "广东 佛山市 顺德区 乐从镇 佛山世纪莲体育中心东门",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 01-05 23:59）",
    "regOpen": null,
-   "regEnd": "2026-12-20 22:00",
-   "url": "https://zuicool.com/event/28600",
+   "regEnd": "2027-01-05 23:59",
+   "url": "https://zuicool.com/event/98166",
    "pinned": false
   },
   {
@@ -150,19 +107,55 @@
    "pinned": false
   },
   {
-   "id": "zc-66254",
-   "name": "2027桐乡半程马拉松",
-   "date": "2027-03-14",
-   "city": "浙江 嘉兴市 桐乡市 桐乡市全民健身中心暨李宁体育园",
+   "id": "zc-55812",
+   "name": "2027南京溧水半程马拉松",
+   "date": "2027-03-07",
+   "city": "江苏 南京市 溧水区 致远路与涌泉路交叉口",
    "region": "江浙沪",
-   "tags": [
-    "田协认证",
-    "A类"
-   ],
-   "regStatus": "报名中（截止 12-18 18:00）",
+   "tags": [],
+   "regStatus": "报名中（截止 01-15 18:00）",
    "regOpen": null,
-   "regEnd": "2026-12-18 18:00",
-   "url": "https://zuicool.com/event/66254",
+   "regEnd": "2027-01-15 18:00",
+   "url": "https://zuicool.com/event/55812",
+   "pinned": false
+  },
+  {
+   "id": "zc-14103",
+   "name": "2027宁海马拉松",
+   "date": "2027-03-07",
+   "city": "浙江 宁波市 宁海县 西门城楼",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-05 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 17:00",
+   "url": "https://zuicool.com/event/14103",
+   "pinned": false
+  },
+  {
+   "id": "zc-52439",
+   "name": "2027龙湾农商银行·温州龙湾半程马拉松",
+   "date": "2027-03-07",
+   "city": "浙江 温州市 龙湾区 温州奥体中心",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-03 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-03 17:00",
+   "url": "https://zuicool.com/event/52439",
+   "pinned": false
+  },
+  {
+   "id": "zc-98192",
+   "name": "2027南京半程马拉松",
+   "date": "2027-03-14",
+   "city": "江苏 南京市 建邺区 中新南京生态科技岛",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-04 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-04 18:00",
+   "url": "https://zuicool.com/event/98192",
    "pinned": false
   },
   {
@@ -199,6 +192,22 @@
    "pinned": true
   },
   {
+   "id": "zc-58481",
+   "name": "2027奉化马拉松",
+   "date": "2027-03-21",
+   "city": "浙江 宁波市 奉化区 奉化区体育中心西一门（桥东岸路）",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 01-05 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 18:00",
+   "url": "https://zuicool.com/event/58481",
+   "pinned": false
+  },
+  {
    "id": "pinned-wuhan-2027",
    "name": "2027 武汉马拉松",
    "date": "2027-03-21",
@@ -215,6 +224,35 @@
    "pinned": true
   },
   {
+   "id": "zc-79117",
+   "name": "2027中国银行武汉马拉松",
+   "date": "2027-03-21",
+   "city": "湖北 武汉市 沿江大道三阳路口",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 12-25 14:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-25 14:00",
+   "url": "https://zuicool.com/event/79117",
+   "pinned": false
+  },
+  {
+   "id": "zc-18731",
+   "name": "2027济宁银行·济宁马拉松",
+   "date": "2027-03-21",
+   "city": "山东 济宁市",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 02-23 10:00）",
+   "regOpen": null,
+   "regEnd": "2027-02-23 10:00",
+   "url": "https://zuicool.com/event/18731",
+   "pinned": false
+  },
+  {
    "id": "pinned-yangzhou-half-2027",
    "name": "2027 扬州鉴真半程马拉松",
    "date": "2027-03-28",
@@ -229,6 +267,45 @@
    "regEnd": null,
    "url": "https://www.yzmls.com/",
    "pinned": true
+  },
+  {
+   "id": "zc-48608",
+   "name": "2027盐城马拉松",
+   "date": "2027-03-28",
+   "city": "江苏 盐城市 盐都区 盐城市奥体中心体育场北门",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-05 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 17:00",
+   "url": "https://zuicool.com/event/48608",
+   "pinned": false
+  },
+  {
+   "id": "zc-39418",
+   "name": "2027芜湖马拉松",
+   "date": "2027-03-28",
+   "city": "安徽 芜湖市 湾沚区 芜湖航空新城运动中心",
+   "region": "江浙沪",
+   "tags": [],
+   "regStatus": "报名中（截止 01-22 16:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-22 16:00",
+   "url": "https://zuicool.com/event/39418",
+   "pinned": false
+  },
+  {
+   "id": "zc-58876",
+   "name": "2027靖和富平半程马拉松",
+   "date": "2027-03-28",
+   "city": "陕西 渭南市 富平县 富平县体育综合运动中心",
+   "region": "国内",
+   "tags": [],
+   "regStatus": "报名中（截止 12-31 17:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-31 17:00",
+   "url": "https://zuicool.com/event/58876",
+   "pinned": false
   },
   {
    "id": "zc-95996",
@@ -310,9 +387,14 @@
  ],
  "news": [
   {
-   "date": "2026-12-11",
-   "title": "河南商丘·2027迎新年10公里长跑，12月12日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/324363"
+   "date": "2026-12-23",
+   "title": "从“新”期待！2027杭州临平半程马拉松 官宣定档",
+   "url": "https://www.zuicool.com/news/archives/325635"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "2027中坝酱油江油马拉松暨\"跑遍四川\"绵阳站，12月25日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/325566"
   }
  ]
 }
