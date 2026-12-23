@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-23 1
- 5:01
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-23 2
+ 0:33
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -545,11 +545,9 @@ DTSTAMP:20261207T001700Z
 LAST-MODIFIED:20261207T001700Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:【资讯】马拉松最新动态（2 条）
+SUMMARY:【资讯】马拉松最新动态（1 条）
 DESCRIPTION:2026-12-23 · 从“新”期待！2027杭州临平半程马拉
- 松 官宣定档\nhttps://www.zuicool.com/news/archives/325635\n\n2026-12-
- 23 · 2027中坝酱油江油马拉松暨"跑遍四川"绵阳站，12月25
- 日10点开启报名\nhttps://www.zuicool.com/news/archives/325566
+ 松 官宣定档\nhttps://www.zuicool.com/news/archives/325635
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
