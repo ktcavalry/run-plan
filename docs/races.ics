@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-23 2
- 0:33
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-24 1
+ 5:15
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -110,8 +110,8 @@ DTEND;VALUE=DATE:20270301
 SUMMARY:【赛事】2027中坝酱油江油马拉松暨"跑遍四川"绵阳
  站
 DESCRIPTION:地点：四川 绵阳市 江油市 江油市体育中心（国
- 内）\n级别：路跑\n报名：即将报名（12-25 10:00）\n详情：
- https://zuicool.com/event/77160
+ 内）\n级别：田协认证 / A类\n报名：即将报名（12-25 10:00
+ ）\n详情：https://zuicool.com/event/77160
 LOCATION:四川 绵阳市 江油市 江油市体育中心
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/77160
@@ -146,8 +146,8 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:【赛事】2027科达制造·佛山马拉松
 DESCRIPTION:地点：广东 佛山市 顺德区 乐从镇 佛山世纪莲
- 体育中心东门（国内）\n级别：路跑\n报名：报名中（截
- 止 01-05 23:59）\n详情：https://zuicool.com/event/98166
+ 体育中心东门（国内）\n级别：C类 / 田协认证\n报名：报
+ 名中（截止 01-05 23:59）\n详情：https://zuicool.com/event/98166
 LOCATION:广东 佛山市 顺德区 乐从镇 佛山世纪莲体育中心
  东门
 CATEGORIES:马拉松赛程
@@ -163,8 +163,8 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:【赛事】2027重庆铜梁马拉松
 DESCRIPTION:地点：重庆 铜梁区 龙城天街南广场（国内）\n
- 级别：路跑\n报名：报名中（截止 01-24 23:59）\n详情：http
- s://zuicool.com/event/38416
+ 级别：田协认证 / A类\n报名：报名中（截止 01-24 23:59）\n
+ 详情：https://zuicool.com/event/38416
 LOCATION:重庆 铜梁区 龙城天街南广场
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/38416
@@ -179,8 +179,8 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:【赛事】2027南京溧水半程马拉松
 DESCRIPTION:地点：江苏 南京市 溧水区 致远路与涌泉路交叉
- 口（江浙沪）\n级别：路跑\n报名：报名中（截止 01-15 18:
- 00）\n详情：https://zuicool.com/event/55812
+ 口（江浙沪）\n级别：田协认证 / A类\n报名：报名中（截
+ 止 01-15 18:00）\n详情：https://zuicool.com/event/55812
 LOCATION:江苏 南京市 溧水区 致远路与涌泉路交叉口
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/55812
@@ -200,8 +200,8 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:【赛事】2027宁海马拉松
 DESCRIPTION:地点：浙江 宁波市 宁海县 西门城楼（江浙沪）
- \n级别：路跑\n报名：报名中（截止 01-05 17:00）\n详情：ht
- tps://zuicool.com/event/14103
+ \n级别：田协认证 / A类\n报名：报名中（截止 01-05 17:00）
+ \n详情：https://zuicool.com/event/14103
 LOCATION:浙江 宁波市 宁海县 西门城楼
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/14103
@@ -221,8 +221,8 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:【赛事】2027龙湾农商银行·温州龙湾半程马拉松
 DESCRIPTION:地点：浙江 温州市 龙湾区 温州奥体中心（江浙
- 沪）\n级别：路跑\n报名：报名中（截止 01-03 17:00）\n详
- 情：https://zuicool.com/event/52439
+ 沪）\n级别：田协认证 / A类\n报名：报名中（截止 01-03 17
+ :00）\n详情：https://zuicool.com/event/52439
 LOCATION:浙江 温州市 龙湾区 温州奥体中心
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/52439
@@ -243,8 +243,8 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:【赛事】2027南京半程马拉松
 DESCRIPTION:地点：江苏 南京市 建邺区 中新南京生态科技岛
- （江浙沪）\n级别：路跑\n报名：报名中（截止 01-04 18:00
- ）\n详情：https://zuicool.com/event/98192
+ （江浙沪）\n级别：田协认证 / A类\n报名：报名中（截止
+  01-04 18:00）\n详情：https://zuicool.com/event/98192
 LOCATION:江苏 南京市 建邺区 中新南京生态科技岛
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/98192
@@ -365,9 +365,9 @@ LAST-MODIFIED:20261207T002000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:【赛事】2027济宁银行·济宁马拉松
-DESCRIPTION:地点：山东 济宁市（国内）\n级别：路跑\n报名
- ：报名中（截止 02-23 10:00）\n详情：https://zuicool.com/event/1
- 8731
+DESCRIPTION:地点：山东 济宁市（国内）\n级别：C类 / 田协
+ 认证\n报名：报名中（截止 02-23 10:00）\n详情：https://zuico
+ ol.com/event/18731
 LOCATION:山东 济宁市
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/18731
@@ -395,6 +395,45 @@ END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:race-zc-36465@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:【赛事】2027宿迁马拉松
+DESCRIPTION:地点：江苏 宿迁市 宿城区 项王故里（江浙沪）
+ \n级别：田协认证 / A类\n报名：即将报名（12-25 10:00）\n
+ 详情：https://zuicool.com/event/36465
+LOCATION:江苏 宿迁市 宿城区 项王故里
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/36465
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明日赛事：2027宿迁马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-36465@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;TZID=Asia/Shanghai:20261225T100000
+DTEND;TZID=Asia/Shanghai:20261225T103000
+SUMMARY:【报名开启】2027宿迁马拉松
+DESCRIPTION:比赛日期：2027-03-28\n地点：江苏 宿迁市 宿城区 
+ 项王故里\n链接：https://zuicool.com/event/36465
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】2027宿迁马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:race-zc-48608@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
@@ -403,8 +442,8 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:【赛事】2027盐城马拉松
 DESCRIPTION:地点：江苏 盐城市 盐都区 盐城市奥体中心体育
- 场北门（江浙沪）\n级别：路跑\n报名：报名中（截止 01-
- 05 17:00）\n详情：https://zuicool.com/event/48608
+ 场北门（江浙沪）\n级别：田协认证 / A类\n报名：报名中
+ （截止 01-05 17:00）\n详情：https://zuicool.com/event/48608
 LOCATION:江苏 盐城市 盐都区 盐城市奥体中心体育场北门
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/48608
@@ -424,8 +463,8 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:【赛事】2027芜湖马拉松
 DESCRIPTION:地点：安徽 芜湖市 湾沚区 芜湖航空新城运动中
- 心（江浙沪）\n级别：路跑\n报名：报名中（截止 01-22 16:
- 00）\n详情：https://zuicool.com/event/39418
+ 心（江浙沪）\n级别：田协认证 / A类\n报名：报名中（截
+ 止 01-22 16:00）\n详情：https://zuicool.com/event/39418
 LOCATION:安徽 芜湖市 湾沚区 芜湖航空新城运动中心
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/39418
@@ -445,8 +484,8 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:【赛事】2027靖和富平半程马拉松
 DESCRIPTION:地点：陕西 渭南市 富平县 富平县体育综合运动
- 中心（国内）\n级别：路跑\n报名：报名中（截止 12-31 17:
- 00）\n详情：https://zuicool.com/event/58876
+ 中心（国内）\n级别：田协认证\n报名：报名中（截止 12-
+ 31 17:00）\n详情：https://zuicool.com/event/58876
 LOCATION:陕西 渭南市 富平县 富平县体育综合运动中心
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/58876
@@ -543,11 +582,15 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
 LAST-MODIFIED:20261207T002000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:【资讯】马拉松最新动态（1 条）
-DESCRIPTION:2026-12-23 · 从“新”期待！2027杭州临平半程马拉
- 松 官宣定档\nhttps://www.zuicool.com/news/archives/325635
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:【资讯】马拉松最新动态（3 条）
+DESCRIPTION:2026-12-24 · 来项王故里做自己的霸王！2027宿迁马
+ 拉松，12月25日10点开启报名\nhttps://www.zuicool.com/news/archive
+ s/325678\n\n2026-12-23 · 从“新”期待！2027杭州临平半程马
+ 拉松 官宣定档\nhttps://www.zuicool.com/news/archives/325635\n\n2026-
+ 12-23 · 2027中坝酱油江油马拉松暨"跑遍四川"绵阳站，12月
+ 25日10点开启报名\nhttps://www.zuicool.com/news/archives/325566
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
