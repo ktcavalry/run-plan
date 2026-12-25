@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24 15:15",
+ "fetchedAt": "2026-12-25 15:34",
  "races": [
   {
    "id": "pinned-jiading-half-2027",
@@ -77,9 +77,9 @@
     "田协认证",
     "A类"
    ],
-   "regStatus": "即将报名（12-25 10:00）",
-   "regOpen": "2026-12-25 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-24 14:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-24 14:00",
    "url": "https://zuicool.com/event/77160",
    "pinned": false
   },
@@ -164,6 +164,22 @@
    "pinned": false
   },
   {
+   "id": "zc-67432",
+   "name": "乐清农商银行·2027乐清半程马拉松",
+   "date": "2027-03-07",
+   "city": "浙江 温州市 乐清市 乐清市体育中心",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 12-31 10:00）",
+   "regOpen": null,
+   "regEnd": "2026-12-31 10:00",
+   "url": "https://zuicool.com/event/67432",
+   "pinned": false
+  },
+  {
    "id": "zc-98192",
    "name": "2027南京半程马拉松",
    "date": "2027-03-14",
@@ -229,6 +245,22 @@
    "pinned": false
   },
   {
+   "id": "zc-65495",
+   "name": "2027西湖半程马拉松",
+   "date": "2027-03-21",
+   "city": "浙江 杭州市 西湖区 黄龙体育中心",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "即将报名（12-29 17:00）",
+   "regOpen": "2026-12-29 17:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/65495",
+   "pinned": false
+  },
+  {
    "id": "pinned-wuhan-2027",
    "name": "2027 武汉马拉松",
    "date": "2027-03-21",
@@ -243,22 +275,6 @@
    "regEnd": null,
    "url": "https://www.wuhanmarathon.org/",
    "pinned": true
-  },
-  {
-   "id": "zc-79117",
-   "name": "2027中国银行武汉马拉松",
-   "date": "2027-03-21",
-   "city": "湖北 武汉市 沿江大道三阳路口",
-   "region": "国内",
-   "tags": [
-    "田协认证",
-    "A类"
-   ],
-   "regStatus": "报名中（截止 12-25 14:00）",
-   "regOpen": null,
-   "regEnd": "2026-12-25 14:00",
-   "url": "https://zuicool.com/event/79117",
-   "pinned": false
   },
   {
    "id": "zc-18731",
@@ -302,9 +318,9 @@
     "田协认证",
     "A类"
    ],
-   "regStatus": "即将报名（12-25 10:00）",
-   "regOpen": "2026-12-25 10:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-18 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-18 18:00",
    "url": "https://zuicool.com/event/36465",
    "pinned": false
   },
@@ -435,19 +451,39 @@
  ],
  "news": [
   {
+   "date": "2026-12-25",
+   "title": "2027宿迁马拉松 竞赛规程",
+   "url": "https://www.zuicool.com/news/archives/325813"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "2027宿迁马拉松 报名须知",
+   "url": "https://www.zuicool.com/news/archives/325810"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "定了！2027西湖半程马拉松，12月29日开启报名",
+   "url": "https://www.zuicool.com/news/archives/325790"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "2027乐清半程马拉松 竞赛规程",
+   "url": "https://www.zuicool.com/news/archives/325782"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "2027乐清半程马拉松 报名须知",
+   "url": "https://www.zuicool.com/news/archives/325779"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "一路繁花，奔赴新程！2027乐清半程马拉松 报名开启",
+   "url": "https://www.zuicool.com/news/archives/325766"
+  },
+  {
    "date": "2026-12-24",
    "title": "来项王故里做自己的霸王！2027宿迁马拉松，12月25日10点开启报名",
    "url": "https://www.zuicool.com/news/archives/325678"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "从“新”期待！2027杭州临平半程马拉松 官宣定档",
-   "url": "https://www.zuicool.com/news/archives/325635"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "2027中坝酱油江油马拉松暨\"跑遍四川\"绵阳站，12月25日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/325566"
   }
  ]
 }
