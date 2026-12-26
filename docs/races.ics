@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-25 1
- 5:34
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-26 1
+ 5:07
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -590,7 +590,7 @@ DTSTAMP:20261207T002000Z
 LAST-MODIFIED:20261207T002000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:【资讯】马拉松最新动态（6 条）
+SUMMARY:【资讯】马拉松最新动态（5 条）
 DESCRIPTION:2026-12-25 · 2027宿迁马拉松 竞赛规程\nhttps://www.zui
  cool.com/news/archives/325813\n\n2026-12-25 · 2027宿迁马拉松 报名
  须知\nhttps://www.zuicool.com/news/archives/325810\n\n2026-12-24 · 定
@@ -598,8 +598,7 @@ DESCRIPTION:2026-12-25 · 2027宿迁马拉松 竞赛规程\nhttps://www.zui
  ool.com/news/archives/325790\n\n2026-12-24 · 2027乐清半程马拉松 
  竞赛规程\nhttps://www.zuicool.com/news/archives/325782\n\n2026-12-24 
  · 2027乐清半程马拉松 报名须知\nhttps://www.zuicool.com/news/ar
- chives/325779\n\n2026-12-24 · 一路繁花，奔赴新程！2027乐清半
- 程马拉松 报名开启\nhttps://www.zuicool.com/news/archives/325766
+ chives/325779
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
