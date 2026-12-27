@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-26 1
- 5:07
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-27 1
+ 4:59
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -498,6 +498,40 @@ URL:https://zuicool.com/event/58876
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:race-zc-51365@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:【赛事】2027鹰潭龙虎山马拉松
+DESCRIPTION:地点：江西 鹰潭市 贵溪市 龙虎山游客中心（国
+ 内）\n级别：C类 / 田协认证\n报名：即将报名（01-01 09:00
+ ）\n详情：https://zuicool.com/event/51365
+LOCATION:江西 鹰潭市 贵溪市 龙虎山游客中心
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/51365
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-51365@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;TZID=Asia/Shanghai:20270101T090000
+DTEND;TZID=Asia/Shanghai:20270101T093000
+SUMMARY:【报名开启】2027鹰潭龙虎山马拉松
+DESCRIPTION:比赛日期：2027-03-28\n地点：江西 鹰潭市 贵溪市 
+ 龙虎山游客中心\n链接：https://zuicool.com/event/51365
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】2027鹰潭龙虎山马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:race-zc-95996@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
@@ -590,15 +624,10 @@ DTSTAMP:20261207T002000Z
 LAST-MODIFIED:20261207T002000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:【资讯】马拉松最新动态（5 条）
+SUMMARY:【资讯】马拉松最新动态（2 条）
 DESCRIPTION:2026-12-25 · 2027宿迁马拉松 竞赛规程\nhttps://www.zui
  cool.com/news/archives/325813\n\n2026-12-25 · 2027宿迁马拉松 报名
- 须知\nhttps://www.zuicool.com/news/archives/325810\n\n2026-12-24 · 定
- 了！2027西湖半程马拉松，12月29日开启报名\nhttps://www.zuic
- ool.com/news/archives/325790\n\n2026-12-24 · 2027乐清半程马拉松 
- 竞赛规程\nhttps://www.zuicool.com/news/archives/325782\n\n2026-12-24 
- · 2027乐清半程马拉松 报名须知\nhttps://www.zuicool.com/news/ar
- chives/325779
+ 须知\nhttps://www.zuicool.com/news/archives/325810
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
