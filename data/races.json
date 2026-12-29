@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27 14:59",
+ "fetchedAt": "2026-12-29 16:02",
  "races": [
   {
    "id": "pinned-jiading-half-2027",
@@ -180,6 +180,38 @@
    "pinned": false
   },
   {
+   "id": "zc-93174",
+   "name": "2027宜宾长江首城马拉松暨跑遍四川（宜宾站）",
+   "date": "2027-03-07",
+   "city": "四川 宜宾市",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 02-04 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-02-04 18:00",
+   "url": "https://zuicool.com/event/93174",
+   "pinned": false
+  },
+  {
+   "id": "zc-46664",
+   "name": "2027自贡恐龙半程马拉松",
+   "date": "2027-03-07",
+   "city": "四川 自贡市 大安区 青龙湖体育公园青龙湖广场",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "即将报名（12-31 10:00）",
+   "regOpen": "2026-12-31 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/46664",
+   "pinned": false
+  },
+  {
    "id": "zc-98192",
    "name": "2027南京半程马拉松",
    "date": "2027-03-14",
@@ -254,9 +286,9 @@
     "田协认证",
     "A类"
    ],
-   "regStatus": "即将报名（12-29 17:00）",
-   "regOpen": "2026-12-29 17:00",
-   "regEnd": null,
+   "regStatus": "报名中（截止 01-07 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-07 17:00",
    "url": "https://zuicool.com/event/65495",
    "pinned": false
   },
@@ -309,6 +341,23 @@
    "pinned": true
   },
   {
+   "id": "zc-34718",
+   "name": "2027中国银行世界田联路跑锦标赛暨扬州半程马拉松",
+   "date": "2027-03-28",
+   "city": "江苏 扬州市 广陵区 扬州市民中心广场",
+   "region": "江浙沪",
+   "tags": [
+    "白金标",
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 01-06 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-06 18:00",
+   "url": "https://zuicool.com/event/34718",
+   "pinned": false
+  },
+  {
    "id": "zc-36465",
    "name": "2027宿迁马拉松",
    "date": "2027-03-28",
@@ -354,6 +403,22 @@
    "regOpen": null,
    "regEnd": "2027-01-22 16:00",
    "url": "https://zuicool.com/event/39418",
+   "pinned": false
+  },
+  {
+   "id": "zc-99549",
+   "name": "2027广元半程马拉松暨跑遍四川（广元站）",
+   "date": "2027-03-28",
+   "city": "四川 广元市 利州区 广元澳源体育中心（南门）",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "即将报名（12-31 10:00）",
+   "regOpen": "2026-12-31 10:00",
+   "regEnd": null,
+   "url": "https://zuicool.com/event/99549",
    "pinned": false
   },
   {
@@ -467,14 +532,29 @@
  ],
  "news": [
   {
-   "date": "2026-12-25",
-   "title": "2027宿迁马拉松 竞赛规程",
-   "url": "https://www.zuicool.com/news/archives/325813"
+   "date": "2026-12-29",
+   "title": "2027西湖半程马拉松 报名须知",
+   "url": "https://www.zuicool.com/news/archives/326196"
   },
   {
-   "date": "2026-12-25",
-   "title": "2027宿迁马拉松 报名须知",
-   "url": "https://www.zuicool.com/news/archives/325810"
+   "date": "2026-12-29",
+   "title": "2027西湖半程马拉松 竞赛规程",
+   "url": "https://www.zuicool.com/news/archives/326189"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "官宣定档！2027多彩贵州马拉松超级联赛（第一站）暨万峰林马拉松",
+   "url": "https://www.zuicool.com/news/archives/326155"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "2027西湖半程马拉松，12月29日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/326146"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "奔跑万里长江第一城！2027宜宾长江首城马拉松，12月29日10点开启报名",
+   "url": "https://www.zuicool.com/news/archives/326076"
   }
  ]
 }
