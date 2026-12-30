@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29 16:02",
+ "fetchedAt": "2026-12-30 15:47",
  "races": [
   {
    "id": "pinned-jiading-half-2027",
@@ -81,6 +81,21 @@
    "regOpen": null,
    "regEnd": "2027-01-24 14:00",
    "url": "https://zuicool.com/event/77160",
+   "pinned": false
+  },
+  {
+   "id": "zc-41042",
+   "name": "2027多彩贵州马拉松超级联赛（第一站）暨万峰林马拉松",
+   "date": "2027-02-28",
+   "city": "贵州 黔西南布依族苗族自治州 兴义市 阳光谷旅游度假区、万峰林景区",
+   "region": "国内",
+   "tags": [
+    "田协认证"
+   ],
+   "regStatus": "报名中（截止 01-19 23:59）",
+   "regOpen": null,
+   "regEnd": "2027-01-19 23:59",
+   "url": "https://zuicool.com/event/41042",
    "pinned": false
   },
   {
@@ -199,7 +214,7 @@
    "id": "zc-46664",
    "name": "2027自贡恐龙半程马拉松",
    "date": "2027-03-07",
-   "city": "四川 自贡市 大安区 青龙湖体育公园青龙湖广场",
+   "city": "四川 自贡市 大安区 青龙湖公园",
    "region": "国内",
    "tags": [
     "田协认证",
@@ -242,6 +257,38 @@
    "regOpen": null,
    "regEnd": "2026-12-31 17:00",
    "url": "https://zuicool.com/event/21203",
+   "pinned": false
+  },
+  {
+   "id": "zc-99557",
+   "name": "2027膳美师宁波马拉松",
+   "date": "2027-03-14",
+   "city": "浙江 宁波市 海曙区 阳光广场",
+   "region": "江浙沪",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 01-05 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-05 17:00",
+   "url": "https://zuicool.com/event/99557",
+   "pinned": false
+  },
+  {
+   "id": "zc-73466",
+   "name": "2027远安半程马拉松",
+   "date": "2027-03-14",
+   "city": "湖北 宜昌市 远安县 桃花岛生态湿地公园",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 02-18 17:00）",
+   "regOpen": null,
+   "regEnd": "2027-02-18 17:00",
+   "url": "https://zuicool.com/event/73466",
    "pinned": false
   },
   {
@@ -322,6 +369,22 @@
    "regOpen": null,
    "regEnd": "2027-02-23 10:00",
    "url": "https://zuicool.com/event/18731",
+   "pinned": false
+  },
+  {
+   "id": "zc-42475",
+   "name": "2027蒙牛清远马拉松赛",
+   "date": "2027-03-21",
+   "city": "广东 清远市 清城区 清远市体育馆北门",
+   "region": "国内",
+   "tags": [
+    "田协认证",
+    "A类"
+   ],
+   "regStatus": "报名中（截止 01-15 18:00）",
+   "regOpen": null,
+   "regEnd": "2027-01-15 18:00",
+   "url": "https://zuicool.com/event/42475",
    "pinned": false
   },
   {
@@ -532,29 +595,44 @@
  ],
  "news": [
   {
-   "date": "2026-12-29",
-   "title": "2027西湖半程马拉松 报名须知",
-   "url": "https://www.zuicool.com/news/archives/326196"
+   "date": "2026-12-30",
+   "title": "2027蒙牛清远马拉松赛 竞赛规程",
+   "url": "https://www.zuicool.com/news/archives/326339"
   },
   {
-   "date": "2026-12-29",
-   "title": "2027西湖半程马拉松 竞赛规程",
-   "url": "https://www.zuicool.com/news/archives/326189"
+   "date": "2026-12-30",
+   "title": "2027蒙牛清远马拉松赛 报名须知",
+   "url": "https://www.zuicool.com/news/archives/326336"
   },
   {
-   "date": "2026-12-29",
-   "title": "官宣定档！2027多彩贵州马拉松超级联赛（第一站）暨万峰林马拉松",
-   "url": "https://www.zuicool.com/news/archives/326155"
+   "date": "2026-12-30",
+   "title": "2027蒙牛清远马拉松赛，12月30日14点开启报名",
+   "url": "https://www.zuicool.com/news/archives/326318"
   },
   {
-   "date": "2026-12-29",
-   "title": "2027西湖半程马拉松，12月29日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/326146"
+   "date": "2026-12-30",
+   "title": "2027宁波马拉松 报名须知",
+   "url": "https://www.zuicool.com/news/archives/326289"
   },
   {
-   "date": "2026-12-28",
-   "title": "奔跑万里长江第一城！2027宜宾长江首城马拉松，12月29日10点开启报名",
-   "url": "https://www.zuicool.com/news/archives/326076"
+   "date": "2026-12-30",
+   "title": "2027宁波马拉松 竞赛规程",
+   "url": "https://www.zuicool.com/news/archives/326283"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "2027宁波马拉松 报名开启",
+   "url": "https://www.zuicool.com/news/archives/326271"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "2027远安半程马拉松 报名开启",
+   "url": "https://www.zuicool.com/news/archives/325285"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "贵州醉美喀斯特风光马拉松！2027多彩贵州马拉松超级联赛（第一站）暨万峰林马拉松 报名开启",
+   "url": "https://www.zuicool.com/news/archives/326229"
   }
  ]
 }

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-29 1
- 6:02
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2026-12-30 1
+ 5:47
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -115,6 +115,25 @@ DESCRIPTION:地点：四川 绵阳市 江油市 江油市体育中心（国
 LOCATION:四川 绵阳市 江油市 江油市体育中心
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/77160
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-41042@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:【赛事】2027多彩贵州马拉松超级联赛（第一站）暨
+ 万峰林马拉松
+DESCRIPTION:地点：贵州 黔西南布依族苗族自治州 兴义市 阳
+ 光谷旅游度假区、万峰林景区（国内）\n级别：田协认证
+ \n报名：报名中（截止 01-19 23:59）\n详情：https://zuicool.com
+ /event/41042
+LOCATION:贵州 黔西南布依族苗族自治州 兴义市 阳光谷旅游
+ 度假区、万峰林景区
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/41042
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -260,10 +279,10 @@ LAST-MODIFIED:20261207T002000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:【赛事】2027自贡恐龙半程马拉松
-DESCRIPTION:地点：四川 自贡市 大安区 青龙湖体育公园青龙
- 湖广场（国内）\n级别：田协认证 / A类\n报名：即将报名
- （12-31 10:00）\n详情：https://zuicool.com/event/46664
-LOCATION:四川 自贡市 大安区 青龙湖体育公园青龙湖广场
+DESCRIPTION:地点：四川 自贡市 大安区 青龙湖公园（国内）
+ \n级别：田协认证 / A类\n报名：即将报名（12-31 10:00）\n
+ 详情：https://zuicool.com/event/46664
+LOCATION:四川 自贡市 大安区 青龙湖公园
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/46664
 TRANSP:TRANSPARENT
@@ -277,8 +296,7 @@ DTSTART;TZID=Asia/Shanghai:20261231T100000
 DTEND;TZID=Asia/Shanghai:20261231T103000
 SUMMARY:【报名开启】2027自贡恐龙半程马拉松
 DESCRIPTION:比赛日期：2027-03-07\n地点：四川 自贡市 大安区 
- 青龙湖体育公园青龙湖广场\n链接：https://zuicool.com/event/4
- 6664
+ 青龙湖公园\n链接：https://zuicool.com/event/46664
 CATEGORIES:马拉松报名
 BEGIN:VALARM
 TRIGGER:-PT30M
@@ -327,6 +345,43 @@ TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027海澜之家无锡马拉松
 END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-99557@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:【赛事】2027膳美师宁波马拉松
+DESCRIPTION:地点：浙江 宁波市 海曙区 阳光广场（江浙沪）
+ \n级别：田协认证 / A类\n报名：报名中（截止 01-05 17:00）
+ \n详情：https://zuicool.com/event/99557
+LOCATION:浙江 宁波市 海曙区 阳光广场
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/99557
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明日赛事：2027膳美师宁波马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-73466@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:【赛事】2027远安半程马拉松
+DESCRIPTION:地点：湖北 宜昌市 远安县 桃花岛生态湿地公园
+ （国内）\n级别：田协认证 / A类\n报名：报名中（截止 02
+ -18 17:00）\n详情：https://zuicool.com/event/73466
+LOCATION:湖北 宜昌市 远安县 桃花岛生态湿地公园
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/73466
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -429,6 +484,22 @@ DESCRIPTION:地点：山东 济宁市（国内）\n级别：C类 / 田协
 LOCATION:山东 济宁市
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/18731
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-42475@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:【赛事】2027蒙牛清远马拉松赛
+DESCRIPTION:地点：广东 清远市 清城区 清远市体育馆北门（
+ 国内）\n级别：田协认证 / A类\n报名：报名中（截止 01-15
+  18:00）\n详情：https://zuicool.com/event/42475
+LOCATION:广东 清远市 清城区 清远市体育馆北门
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/42475
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -716,18 +787,18 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
 LAST-MODIFIED:20261207T002000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:【资讯】马拉松最新动态（5 条）
-DESCRIPTION:2026-12-29 · 2027西湖半程马拉松 报名须知\nhttps://w
- ww.zuicool.com/news/archives/326196\n\n2026-12-29 · 2027西湖半程马
- 拉松 竞赛规程\nhttps://www.zuicool.com/news/archives/326189\n\n2026-
- 12-29 · 官宣定档！2027多彩贵州马拉松超级联赛（第一站
- ）暨万峰林马拉松\nhttps://www.zuicool.com/news/archives/326155\n\n
- 2026-12-29 · 2027西湖半程马拉松，12月29日10点开启报名\nhtt
- ps://www.zuicool.com/news/archives/326146\n\n2026-12-28 · 奔跑万里长
- 江第一城！2027宜宾长江首城马拉松，12月29日10点开启报
- 名\nhttps://www.zuicool.com/news/archives/326076
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:【资讯】马拉松最新动态（6 条）
+DESCRIPTION:2026-12-30 · 2027蒙牛清远马拉松赛 竞赛规程\nhttps:
+ //www.zuicool.com/news/archives/326339\n\n2026-12-30 · 2027蒙牛清远
+ 马拉松赛 报名须知\nhttps://www.zuicool.com/news/archives/326336\n\
+ n2026-12-30 · 2027蒙牛清远马拉松赛，12月30日14点开启报名\
+ nhttps://www.zuicool.com/news/archives/326318\n\n2026-12-30 · 2027宁波
+ 马拉松 报名须知\nhttps://www.zuicool.com/news/archives/326289\n\n20
+ 26-12-30 · 2027宁波马拉松 竞赛规程\nhttps://www.zuicool.com/news
+ /archives/326283\n\n2026-12-30 · 2027宁波马拉松 报名开启\nhttps:
+ //www.zuicool.com/news/archives/326271
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
