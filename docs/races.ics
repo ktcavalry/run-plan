@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:马拉松赛程
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2027-01-01 1
- 6:00
+X-WR-CALDESC:马拉松比赛资讯与赛程推送 · 更新于 2027-01-02 1
+ 5:38
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -19,29 +19,6 @@ TZNAME:CST
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:race-pinned-jiading-half-2027@ktcavalry.github.io
-SEQUENCE:20
-DTSTAMP:20261207T002000Z
-LAST-MODIFIED:20261207T002000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:【赛事】2027 上海嘉定半程马拉松暨蒸蒸日上迎新
- 跑
-DESCRIPTION:地点：上海 嘉定区（上赛场）（江浙沪）\n级别
- ：半马 / 迎新跑\n报名：报名已截止\n详情：https://www.zuic
- ool.com/events
-LOCATION:上海 嘉定区（上赛场）
-CATEGORIES:马拉松赛程
-URL:https://www.zuicool.com/events
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:明日赛事：2027 上海嘉定半程马拉松暨蒸蒸日上
- 迎新跑
-END:VALARM
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:race-pinned-chongqing-2027@ktcavalry.github.io
 SEQUENCE:20
@@ -98,6 +75,23 @@ ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027紫金农商银行南京仙林半程马拉
  松
 END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-54691@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:【赛事】2027"奔跑云巅”系列赛(曲靖站)暨2027曲靖
+ 罗平花海马拉松
+DESCRIPTION:地点：云南 曲靖市 罗平县 罗平县体育中心（国
+ 内）\n级别：田协认证 / A类\n报名：报名中（截止 02-09 23
+ :59）\n详情：https://zuicool.com/event/54691
+LOCATION:云南 曲靖市 罗平县 罗平县体育中心
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/54691
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -229,6 +223,46 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:明日赛事：2027龙湾农商银行·温州龙湾半程马拉
+ 松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-41936@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:【赛事】上马系列赛·2027上海女子半程马拉松
+DESCRIPTION:地点：上海 长宁区 遵义路（江浙沪）\n级别：C
+ 类 / 田协认证\n报名：即将报名（01-04 14:00）\n详情：https
+ ://zuicool.com/event/41936
+LOCATION:上海 长宁区 遵义路
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/41936
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明日赛事：上马系列赛·2027上海女子半程马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-41936@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;TZID=Asia/Shanghai:20270104T140000
+DTEND;TZID=Asia/Shanghai:20270104T143000
+SUMMARY:【报名开启】上马系列赛·2027上海女子半程马拉松
+DESCRIPTION:比赛日期：2027-03-07\n地点：上海 长宁区 遵义路\
+ n链接：https://zuicool.com/event/41936
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】上马系列赛·2027上海女子半程马拉
  松
 END:VALARM
 TRANSP:TRANSPARENT
@@ -390,6 +424,45 @@ END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:race-zc-12643@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:【赛事】2027扬子江海事江阴半程马拉松
+DESCRIPTION:地点：江苏 无锡市 江阴市 江阴市体育中心（江
+ 浙沪）\n级别：田协认证 / A类\n报名：即将报名（01-06 10:
+ 00）\n详情：https://zuicool.com/event/12643
+LOCATION:江苏 无锡市 江阴市 江阴市体育中心
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/12643
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明日赛事：2027扬子江海事江阴半程马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-12643@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;TZID=Asia/Shanghai:20270106T100000
+DTEND;TZID=Asia/Shanghai:20270106T103000
+SUMMARY:【报名开启】2027扬子江海事江阴半程马拉松
+DESCRIPTION:比赛日期：2027-03-21\n地点：江苏 无锡市 江阴市 
+ 江阴市体育中心\n链接：https://zuicool.com/event/12643
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】2027扬子江海事江阴半程马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:race-zc-65495@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
@@ -461,6 +534,40 @@ DESCRIPTION:地点：广东 清远市 清城区 清远市体育馆北门（
 LOCATION:广东 清远市 清城区 清远市体育馆北门
 CATEGORIES:马拉松赛程
 URL:https://zuicool.com/event/42475
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:race-zc-34138@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:【赛事】2027重庆荣昌半程马拉松
+DESCRIPTION:地点：重庆 荣昌区 人民广场（国内）\n级别：C
+ 类\n报名：即将报名（01-04 10:00）\n详情：https://zuicool.com/
+ event/34138
+LOCATION:重庆 荣昌区 人民广场
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/34138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-34138@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;TZID=Asia/Shanghai:20270104T100000
+DTEND;TZID=Asia/Shanghai:20270104T103000
+SUMMARY:【报名开启】2027重庆荣昌半程马拉松
+DESCRIPTION:比赛日期：2027-03-21\n地点：重庆 荣昌区 人民广
+ 场\n链接：https://zuicool.com/event/34138
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】2027重庆荣昌半程马拉松
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -647,6 +754,41 @@ END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:race-zc-28505@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:【赛事】2027遂宁观音湖马拉松
+DESCRIPTION:地点：四川 遂宁市 船山区 遂宁体育中心·五彩
+ 缤纷路（国内）\n级别：田协认证 / A类\n报名：即将报名
+ （01-11 10:00）\n详情：https://zuicool.com/event/28505
+LOCATION:四川 遂宁市 船山区 遂宁体育中心·五彩缤纷路
+CATEGORIES:马拉松赛程
+URL:https://zuicool.com/event/28505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:regopen-zc-28505@ktcavalry.github.io
+SEQUENCE:20
+DTSTAMP:20261207T002000Z
+LAST-MODIFIED:20261207T002000Z
+DTSTART;TZID=Asia/Shanghai:20270111T100000
+DTEND;TZID=Asia/Shanghai:20270111T103000
+SUMMARY:【报名开启】2027遂宁观音湖马拉松
+DESCRIPTION:比赛日期：2027-04-11\n地点：四川 遂宁市 船山区 
+ 遂宁体育中心·五彩缤纷路\n链接：https://zuicool.com/event/28
+ 505
+CATEGORIES:马拉松报名
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【报名开启】2027遂宁观音湖马拉松
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:race-zc-51365@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
@@ -753,21 +895,21 @@ UID:marathon-news-latest@ktcavalry.github.io
 SEQUENCE:20
 DTSTAMP:20261207T002000Z
 LAST-MODIFIED:20261207T002000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
 SUMMARY:【资讯】马拉松最新动态（6 条）
-DESCRIPTION:2027-01-01 · 2027铜陵半程马拉松 报名开启\nhttps://w
- ww.zuicool.com/news/archives/326606\n\n2027-01-01 · 赴一场春江十里
- 的相遇！2027南京北岸马拉松 报名开启\nhttps://www.zuicool.co
- m/news/archives/326594\n\n2026-12-31 · 听见浪声，跑见海口！2027
-  咪咕10K路跑系列赛（海口站）报名开启\nhttps://www.zuicool.
- com/news/archives/326583\n\n2026-12-31 · 官宣定档丨3月28日开跑
- ，2027绍兴·上虞半程马拉松十一周年如约而至\nhttps://www.
- zuicool.com/news/archives/326500\n\n2026-12-31 · 2027连南半程马拉
- 松定档3月28日！十载瑶马邀您一起醉春光\nhttps://www.zuicoo
- l.com/news/archives/326491\n\n2026-12-31 · 上马系列赛·2027上海苏
- 州河半程马拉松赛 竞赛规程\nhttps://www.zuicool.com/news/archiv
- es/326485
+DESCRIPTION:2027-01-02 · 竞赛规程 | 上马系列赛·2027上海女子
+ 半程马拉松\nhttps://www.zuicool.com/news/archives/326711\n\n2027-01-0
+ 2 · 直通上马！上马系列赛·2027上海女子半程马拉松，1
+ 月4日14点开启报名\nhttps://www.zuicool.com/news/archives/326702\n\n
+ 2027-01-02 · 定档！2027扬子江海事江阴半程马拉松将于3月2
+ 1日鸣枪开赛！\nhttps://www.zuicool.com/news/archives/326686\n\n2027-
+ 01-02 · 官宣定档｜2027重庆荣昌半程马拉松，3月21日不见
+ 不散！\nhttps://www.zuicool.com/news/archives/326680\n\n2027-01-01 · 
+ 报名 | 2027"奔跑云巅”系列赛(曲靖站)暨2027曲靖罗平花海
+ 马拉松\nhttps://www.zuicool.com/news/archives/326650\n\n2027-01-01 · 2
+ 027铜陵半程马拉松 报名开启\nhttps://www.zuicool.com/news/archiv
+ es/326606
 CATEGORIES:马拉松资讯
 TRANSP:TRANSPARENT
 END:VEVENT
